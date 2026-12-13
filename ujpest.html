@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dachshund Park | Újpest</title><link rel="icon" href="data:,">
+<style>
+body{margin:0;overflow:hidden;background:#15141a;color:#fff9df;font:600 14px system-ui}
+canvas{display:block}
+button{font:inherit;color:inherit}
+kbd{font:600 12px system-ui;letter-spacing:2px;color:#293528;background:#fff8e4;padding:4px 8px;border-radius:6px;box-shadow:0 2px #cdbfa3}
+#veil{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:#15141a;color:#fff9df;font-size:16px;opacity:0;pointer-events:none;transition:opacity .25s}
+#veil.on{opacity:1;pointer-events:auto}
+/* Hill */
+#hill-hud aside{position:fixed;top:18px;left:18px;white-space:nowrap;display:flex;align-items:center;gap:9px;padding:8px 14px;background:#1a301fe0;box-shadow:0 4px 16px #2c260f24;border:1px solid #fff4;border-radius:28px}
+#treats,#roll,#roll-town{position:fixed;display:flex;align-items:center;gap:8px;box-shadow:0 3px 14px #2b1f1529;border-radius:30px}
+#treats{right:18px;top:18px;background:#fff7df;color:#57382b;padding:9px 16px;font-size:16px}
+#treats span{opacity:.64;font-size:13px}
+#treats.found{animation:pop .5s ease;background:#ffeaaf}
+@keyframes pop{50%{transform:scale(1.2)}}
+#roll,#roll-town{border:0;color:inherit;cursor:pointer;bottom:8%;left:50%;transform:translateX(-50%);background:#72263b;padding:11px 20px;font-size:16px}
+#ujpest-hud #roll-town{background:#72263b;padding:11px 20px;font-size:16px}
+/* Újpest */
+#ujpest-hud header,#ujpest-hud footer{position:fixed;left:16px;display:flex;align-items:center;gap:12px;padding:10px 15px;background:#1a301fe6;box-shadow:0 4px 16px #2c260f24;border:1px solid #fff4;border-radius:26px}
+#ujpest-hud header{top:16px}#ujpest-hud footer{bottom:16px;font-size:12px}
+#ujpest-hud button{background:none;border:none;cursor:pointer;padding:0}
+#ujpest-hud kbd{font:650 12px system-ui;letter-spacing:1px;padding:3px 6px;border-radius:5px;box-shadow:none}
+#progress{color:#fdd793}
+#sniffs{color:#ffe7a6}
+#toast{position:fixed;top:72px;left:0;right:0;margin:auto;width:fit-content;transform:translateY(-8px);max-width:min(560px,90vw);padding:10px 18px;border-radius:22px;background:#fff7df;color:#57382b;box-shadow:0 4px 16px #2c260f33;opacity:0;transition:.3s;pointer-events:none;text-align:center}
+#toast.on{opacity:1;transform:none}
+#map{display:none;position:fixed;inset:0;margin:auto;width:min(92vw,155vh);height:auto;z-index:5;box-shadow:0 0 0 120vw #0c190e88;border-radius:16px;cursor:pointer}
+#credit{position:fixed;bottom:2px;left:22px;font:10px system-ui;color:#fff;text-shadow:0 1px 3px #000;background:#142e2077}
+@media(max-width:550px){#hill-hud aside{font-size:11px;gap:5px;left:8px}kbd{font-size:10px;padding:4px}#treats{right:8px;padding:6px 12px}}
+@media(max-width:640px){#ujpest-hud header,#ujpest-hud footer{font-size:11px;gap:6px;left:5px}#ujpest-hud footer{bottom:68px}}
+</style>  <script type="module" crossorigin src="./assets/three.module-gha5j-I1.js"></script>
+  <script type="module" crossorigin src="./assets/main-BBYKoGWj.js"></script>
+</head>
+<body>
+<div id="hill-hud" hidden><aside><span><kbd>WASD</kbd> or click</span> <span class="sprint"><kbd>Space</kbd> Sprint</span></aside>
+<div id="treats" aria-label="Treats" aria-live="polite"><svg width="26" height="22" viewBox="0 0 32 26" aria-hidden="true"><path transform="rotate(-29 16 13)" fill="#e69f48" stroke="#984d23" stroke-width="1.5" d="M8 9C8 3 0 5 2 10Q2 12 4 13C-2 17 6 23 8 17H24C26 23 34 17 28 13C34 9 26 3 24 9Z"/></svg><b id="count">0</b><span>/ 1</span></div>
+<button id="roll" type="button" hidden><kbd>Tap Space</kbd> Roll</button></div>
+<div id="ujpest-hud" hidden><header><span id="place">Újpest</span><span id="progress"></span><span id="sniffs"></span></header>
+<div id="toast" role="status"></div>
+<button id="roll-town" type="button" hidden><kbd>Tap Space</kbd> Roll down the hill</button>
+<footer><span><kbd>WASD</kbd> or click</span><span class="sprint"><kbd>Space</kbd> Sprint</span><span title="Or hold the middle mouse button and drag"><kbd>Q</kbd><kbd>E</kbd> Turn</span><button id="follow" type="button"><kbd>F</kbd> <span>Follow scent</span></button><button id="toggle" type="button"><kbd>M</kbd> Map</button><button id="night" type="button"><kbd>N</kbd> <span>Night</span></button></footer>
+<a id="credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a>
+<canvas id="map" width="1600" height="840"></canvas></div>
+<div id="veil" class="on">Loading Újpest…</div></body></html>
