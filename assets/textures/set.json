@@ -254,6 +254,39 @@
     0.2358
    ],
    "rough": 0.818
+  },
+  {
+   "name": "fur",
+   "asset": "Fabric084",
+   "use": "cats, hedgehog, mice, rats and birds",
+   "mean": [
+    0.2899,
+    0.2899,
+    0.2899
+   ],
+   "rough": 0.794
+  },
+  {
+   "name": "grime",
+   "asset": "SurfaceImperfections014",
+   "use": "car paint: road dust and dull patches",
+   "mean": [
+    0.0911,
+    0.0911,
+    0.0911
+   ],
+   "rough": 0.702
+  },
+  {
+   "name": "canopy",
+   "asset": "Moss002",
+   "use": "the far trees and the far meadow",
+   "mean": [
+    0.0724,
+    0.1368,
+    0.0107
+   ],
+   "rough": 0.609
   }
  ],
  "single": [
@@ -267,6 +300,17 @@
     0.2051
    ],
    "rough": 0.605
+  },
+  {
+   "name": "terrace",
+   "asset": "Marble012",
+   "use": "the terrace tiles of Cuki's house, cut from the slab photo by tiled()",
+   "mean": [
+    0.4903,
+    0.4903,
+    0.4903
+   ],
+   "rough": 0.095
   }
  ]
 }

@@ -36,7 +36,7 @@ the roughness map into one JPEG (`<name>_n.jpg`: red and green = normal, blue = 
 The displacement (depth) map is saved as `<name>_h.webp` and used since 22 Dec 2026 (spec 052): gap shade on
 computers, true relief near the camera on the strong tiers. Ambient occlusion maps are not used. `textures/set.json` lists the layers with
 their mean colours. The whole set is 3.9 MB
-(phones skip the depth maps, 1.1 MB). `paint`, `metal`, `rubber`, `court`, `slate` and `cloth` are turned to grey; the game colours them.
+(phones skip the depth maps, 1.1 MB). `paint`, `metal`, `rubber`, `court`, `slate`, `cloth`, `fur`, `grime` and `terrace` are turned to grey; the game colours them.
 
 | File | Source | Author | License | Checked |
 | --- | --- | --- | --- | --- |
@@ -64,16 +64,20 @@ their mean colours. The whole set is 3.9 MB
 | textures/slate_c.webp, slate_n.jpg, slate_h.webp | https://ambientcg.com/a/RoofingTiles003 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 | textures/cloth_c.webp, cloth_n.jpg, cloth_h.webp | https://ambientcg.com/a/Fabric066 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 | textures/hex_c.webp, hex_n.jpg, hex_h.webp | https://ambientcg.com/a/PavingStones130 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/fur_c.webp, fur_n.jpg, fur_h.webp | https://ambientcg.com/a/Fabric084 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/grime_c.webp, grime_n.jpg, grime_h.webp | https://ambientcg.com/a/SurfaceImperfections014 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/canopy_c.webp, canopy_n.jpg, canopy_h.webp | https://ambientcg.com/a/Moss002 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/terrace_c.webp, terrace_n.jpg, terrace_h.webp | https://ambientcg.com/a/Marble012 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 
 ## Models: trees, street props, cars
 
-Geometry, leaf textures, birch bark and far-view pictures are made by this project's own scripts
+Geometry, birch bark and far-view pictures are made by this project's own scripts
 (tools/blender/trees_atlas.py, trees.py, props.py, cars.py, play.py; rebuild with tools/blender/common_build.sh).
 The playground pieces, dog-park gear, fence and fountain (models/prop_play.glb, prop_park.glb) are modelled
 in tools/blender/play.py with vertex colours only: no outside source. The same goes for the dog toys, street
 dressing and the pieces of Adyliget park (models/prop_town.glb, prop_cuki.glb; tools/blender/pieces.py).
 In the game the props also take the photo materials above (wood, paint, metal, rock, rubber, concrete), laid on
-by models/surface.js. Of the model files, only the bark photographs below are third-party.
+by models/surface.js. Of the model files, only the bark and leaf photographs below are third-party.
 
 | File | Source | Author | License | Checked |
 | --- | --- | --- | --- | --- |
@@ -81,6 +85,11 @@ by models/surface.js. Of the model files, only the bark photographs below are th
 | models/tree_maple.webp (bark strip) | https://polyhaven.com/a/trident_maple_bark | Poly Haven | CC0 | 2026-12-20 |
 | models/tree_cherry.webp (bark strip) | https://polyhaven.com/a/sakura_bark | Poly Haven | CC0 | 2026-12-20 |
 | models/tree_spruce.webp (bark strip) | https://polyhaven.com/a/pine_bark | Poly Haven | CC0 | 2026-12-20 |
+| models/tree_lime.webp, tree_shrub.webp (leaves) | https://ambientcg.com/a/LeafSet024 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| models/tree_maple.webp (leaves) | https://ambientcg.com/a/LeafSet010 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| models/tree_birch.webp (leaves) | https://ambientcg.com/a/LeafSet014 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| models/tree_cherry.webp (leaves) | https://ambientcg.com/a/LeafSet022 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| models/tree_spruce.webp (leaves) | https://ambientcg.com/a/LeafSet019 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 
 Changes: the 1k diffuse map was cropped to its left half, scaled to 256 x 1024 and pasted into the
 species atlas; no other maps of the sets are used.
