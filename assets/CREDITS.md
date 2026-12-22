@@ -33,8 +33,10 @@ district-ground.js, district-buildings.js). All are CC0 from ambientCG (author: 
 downloaded as the 1K-JPG set on 20 Dec 2026 and rebuilt by `tools/textures/fetch.py`: halved to
 512 px, colour saved as WebP (`<name>_c.webp`), and the OpenGL normal map's x and y packed with
 the roughness map into one JPEG (`<name>_n.jpg`: red and green = normal, blue = roughness).
-Displacement and ambient occlusion maps are not used. `textures/set.json` lists the layers with
-their mean colours. The whole set is 1.7 MB.
+The displacement (depth) map is saved as `<name>_h.webp` and used since 22 Dec 2026 (spec 052): gap shade on
+computers, true relief near the camera on the strong tiers. Ambient occlusion maps are not used. `textures/set.json` lists the layers with
+their mean colours. The whole set is 3.9 MB
+(phones skip the depth maps, 1.1 MB). `paint`, `metal` and `rubber` are turned to grey; the game colours them.
 
 | File | Source | Author | License | Checked |
 | --- | --- | --- | --- | --- |
@@ -47,6 +49,14 @@ their mean colours. The whole set is 1.7 MB.
 | textures/plaster_c.webp, plaster_n.jpg | https://ambientcg.com/a/Plaster001 | Lennart Demes (ambientCG) | CC0 | 2026-12-20 |
 | textures/rooftiles_c.webp, rooftiles_n.jpg | https://ambientcg.com/a/RoofingTiles014B | Lennart Demes (ambientCG) | CC0 | 2026-12-20 |
 | textures/bitumen_c.webp, bitumen_n.jpg | https://ambientcg.com/a/Asphalt028A | Lennart Demes (ambientCG) | CC0 | 2026-12-20 |
+| textures/brick_c.webp, brick_n.jpg, brick_h.webp | https://ambientcg.com/a/Bricks101 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/rubble_c.webp, rubble_n.jpg, rubble_h.webp | https://ambientcg.com/a/Bricks075A | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/setts_c.webp, setts_n.jpg, setts_h.webp | https://ambientcg.com/a/PavingStones070 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/wood_c.webp, wood_n.jpg, wood_h.webp | https://ambientcg.com/a/Wood049 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/paint_c.webp, paint_n.jpg, paint_h.webp | https://ambientcg.com/a/PaintedMetal004 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/metal_c.webp, metal_n.jpg, metal_h.webp | https://ambientcg.com/a/Metal055A | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/rock_c.webp, rock_n.jpg, rock_h.webp | https://ambientcg.com/a/Rock030 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/rubber_c.webp, rubber_n.jpg, rubber_h.webp | https://ambientcg.com/a/Rubber004 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 
 ## Models: trees, street props, cars
 
@@ -55,7 +65,8 @@ Geometry, leaf textures, birch bark and far-view pictures are made by this proje
 The playground pieces, dog-park gear, fence and fountain (models/prop_play.glb, prop_park.glb) are modelled
 in tools/blender/play.py with vertex colours only: no outside source. The same goes for the dog toys, street
 dressing and the pieces of Adyliget park (models/prop_town.glb, prop_cuki.glb; tools/blender/pieces.py).
-Only the bark photographs below are third-party.
+In the game the props also take the photo materials above (wood, paint, metal, rock, rubber, concrete), laid on
+by models/surface.js. Of the model files, only the bark photographs below are third-party.
 
 | File | Source | Author | License | Checked |
 | --- | --- | --- | --- | --- |

@@ -100,6 +100,94 @@
     0.0603
    ],
    "rough": 0.634
+  },
+  {
+   "name": "brick",
+   "asset": "Bricks101",
+   "use": "brick wall feet, sheds, chimneys, brick under fallen render",
+   "mean": [
+    0.3632,
+    0.177,
+    0.1156
+   ],
+   "rough": 0.628
+  },
+  {
+   "name": "rubble",
+   "asset": "Bricks075A",
+   "use": "rubble-stone wall feet",
+   "mean": [
+    0.2742,
+    0.2339,
+    0.1621
+   ],
+   "rough": 0.596
+  },
+  {
+   "name": "setts",
+   "asset": "PavingStones070",
+   "use": "streets mapped as sett or cobblestone, the memorial circle",
+   "mean": [
+    0.2723,
+    0.2644,
+    0.24
+   ],
+   "rough": 0.518
+  },
+  {
+   "name": "wood",
+   "asset": "Wood049",
+   "use": "boards and posts of props: the grain runs along u",
+   "mean": [
+    0.202,
+    0.1273,
+    0.0769
+   ],
+   "rough": 0.505
+  },
+  {
+   "name": "paint",
+   "asset": "PaintedMetal004",
+   "use": "powder coat and painted steel of props",
+   "mean": [
+    0.189,
+    0.189,
+    0.189
+   ],
+   "rough": 0.154
+  },
+  {
+   "name": "metal",
+   "asset": "Metal055A",
+   "use": "galvanised and bare steel of props",
+   "mean": [
+    0.5165,
+    0.5165,
+    0.5165
+   ],
+   "rough": 0.274
+  },
+  {
+   "name": "rock",
+   "asset": "Rock030",
+   "use": "boulders, plinths, basalt blocks",
+   "mean": [
+    0.0826,
+    0.0771,
+    0.0644
+   ],
+   "rough": 0.693
+  },
+  {
+   "name": "rubber",
+   "asset": "Rubber004",
+   "use": "tyres, seats, mats",
+   "mean": [
+    0.0254,
+    0.0254,
+    0.0254
+   ],
+   "rough": 0.591
   }
  ]
 }
