@@ -36,7 +36,7 @@ the roughness map into one JPEG (`<name>_n.jpg`: red and green = normal, blue = 
 The displacement (depth) map is saved as `<name>_h.webp` and used since 22 Dec 2026 (spec 052): gap shade on
 computers, true relief near the camera on the strong tiers. Ambient occlusion maps are not used. `textures/set.json` lists the layers with
 their mean colours. The whole set is 3.9 MB
-(phones skip the depth maps, 1.1 MB). `paint`, `metal` and `rubber` are turned to grey; the game colours them.
+(phones skip the depth maps, 1.1 MB). `paint`, `metal`, `rubber`, `court`, `slate` and `cloth` are turned to grey; the game colours them.
 
 | File | Source | Author | License | Checked |
 | --- | --- | --- | --- | --- |
@@ -57,6 +57,13 @@ their mean colours. The whole set is 3.9 MB
 | textures/metal_c.webp, metal_n.jpg, metal_h.webp | https://ambientcg.com/a/Metal055A | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 | textures/rock_c.webp, rock_n.jpg, rock_h.webp | https://ambientcg.com/a/Rock030 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 | textures/rubber_c.webp, rubber_n.jpg, rubber_h.webp | https://ambientcg.com/a/Rubber004 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/court_c.webp, court_n.jpg, court_h.webp | https://ambientcg.com/a/Rubber003 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/sand_c.webp, sand_n.jpg, sand_h.webp | https://ambientcg.com/a/Ground080 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/litter_c.webp, litter_n.jpg, litter_h.webp | https://ambientcg.com/a/Ground023 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/chips_c.webp, chips_n.jpg, chips_h.webp | https://ambientcg.com/a/WoodChips003 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/slate_c.webp, slate_n.jpg, slate_h.webp | https://ambientcg.com/a/RoofingTiles003 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/cloth_c.webp, cloth_n.jpg, cloth_h.webp | https://ambientcg.com/a/Fabric066 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/hex_c.webp, hex_n.jpg, hex_h.webp | https://ambientcg.com/a/PavingStones130 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 
 ## Models: trees, street props, cars
 

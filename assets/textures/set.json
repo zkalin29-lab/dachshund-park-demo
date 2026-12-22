@@ -188,6 +188,85 @@
     0.0254
    ],
    "rough": 0.591
+  },
+  {
+   "name": "court",
+   "asset": "Rubber003",
+   "use": "granulated sports rubber: running tracks, courts, outdoor gyms",
+   "mean": [
+    0.1071,
+    0.1071,
+    0.1071
+   ],
+   "rough": 0.61
+  },
+  {
+   "name": "sand",
+   "asset": "Ground080",
+   "use": "sandpits, playground sand, clay courts",
+   "mean": [
+    0.4622,
+    0.3433,
+    0.1652
+   ],
+   "rough": 0.657
+  },
+  {
+   "name": "litter",
+   "asset": "Ground023",
+   "use": "woodland floor",
+   "mean": [
+    0.1502,
+    0.1116,
+    0.075
+   ],
+   "rough": 0.472
+  },
+  {
+   "name": "chips",
+   "asset": "WoodChips003",
+   "use": "paths mapped as woodchips",
+   "mean": [
+    0.3846,
+    0.2488,
+    0.1351
+   ],
+   "rough": 0.594
+  },
+  {
+   "name": "slate",
+   "asset": "RoofingTiles003",
+   "use": "grey pitched roofs",
+   "mean": [
+    0.039,
+    0.039,
+    0.039
+   ],
+   "rough": 0.683
+  },
+  {
+   "name": "cloth",
+   "asset": "Fabric066",
+   "use": "clothes",
+   "mean": [
+    0.2358,
+    0.2358,
+    0.2358
+   ],
+   "rough": 0.818
+  }
+ ],
+ "single": [
+  {
+   "name": "hex",
+   "asset": "PavingStones130",
+   "use": "the drive of Cuki's house",
+   "mean": [
+    0.3424,
+    0.2646,
+    0.2051
+   ],
+   "rough": 0.605
   }
  ]
 }
