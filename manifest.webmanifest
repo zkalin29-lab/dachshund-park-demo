@@ -1,0 +1,16 @@
+{
+ "name": "Dachshund Park · Újpest",
+ "short_name": "Dachshund Park",
+ "description": "Walk a dachshund through Újpest: sniff out treats, meet the neighbourhood dogs, roll down the hills.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "any",
+ "background_color": "#1a301f",
+ "theme_color": "#1a301f",
+ "icons": [
+  {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "size": 512,
+ "source": "https://ambientcg.com (CC0)",
+ "layers": [
+  {
+   "name": "asphalt",
+   "asset": "Asphalt020S",
+   "use": "carriageways and car parks",
+   "mean": [
+    0.1454,
+    0.1483,
+    0.1356
+   ],
+   "rough": 0.644
+  },
+  {
+   "name": "slabs",
+   "asset": "PavingStones133",
+   "use": "pavements: 4 x 4 concrete slabs per tile",
+   "mean": [
+    0.4245,
+    0.3791,
+    0.2652
+   ],
+   "rough": 0.555
+  },
+  {
+   "name": "gravel",
+   "asset": "Ground091",
+   "use": "compacted gravel footpaths, sand",
+   "mean": [
+    0.4534,
+    0.3791,
+    0.2786
+   ],
+   "rough": 0.544
+  },
+  {
+   "name": "soil",
+   "asset": "Ground103",
+   "use": "bare earth under trees, flowerbeds",
+   "mean": [
+    0.2021,
+    0.1434,
+    0.0849
+   ],
+   "rough": 0.66
+  },
+  {
+   "name": "grass",
+   "asset": "Grass004",
+   "use": "lawns",
+   "mean": [
+    0.125,
+    0.1594,
+    0.0335
+   ],
+   "rough": 0.264
+  },
+  {
+   "name": "concrete",
+   "asset": "Concrete025",
+   "use": "kerbstones, panel-block walls",
+   "mean": [
+    0.4868,
+    0.478,
+    0.4728
+   ],
+   "rough": 0.533
+  },
+  {
+   "name": "plaster",
+   "asset": "Plaster001",
+   "use": "rendered walls",
+   "mean": [
+    0.6804,
+    0.6539,
+    0.6307
+   ],
+   "rough": 0.791
+  },
+  {
+   "name": "rooftiles",
+   "asset": "RoofingTiles014B",
+   "use": "pitched roofs",
+   "mean": [
+    0.2435,
+    0.106,
+    0.0608
+   ],
+   "rough": 0.697
+  },
+  {
+   "name": "bitumen",
+   "asset": "Asphalt028A",
+   "use": "flat roofs",
+   "mean": [
+    0.069,
+    0.0679,
+    0.0603
+   ],
+   "rough": 0.634
+  }
+ ]
+}

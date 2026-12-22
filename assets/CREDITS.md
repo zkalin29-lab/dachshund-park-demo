@@ -5,7 +5,64 @@ with the source page, the author, the license and the date it was checked (see d
 
 | File | Source | Author | License | Checked |
 | --- | --- | --- | --- | --- |
-| (none yet) | | | | |
+| textures/real/clay-tiles.jpg | [Clay Roof Tiles 02](https://polyhaven.com/a/clay_roof_tiles_02), 1k diffuse, converted to a greyscale detail map by tools/detail-maps.py | Amal Kumar | CC0 | 20 Dec 2026 |
+| textures/real/roofing.jpg | [Bitumen](https://polyhaven.com/a/bitumen), 1k diffuse, converted as above | Rob Tuytel | CC0 | 20 Dec 2026 |
+| textures/real/plaster.jpg | [White Stucco 02](https://polyhaven.com/a/white_stucco_02), 1k diffuse, converted as above | Dimitrios Savva | CC0 | 20 Dec 2026 |
 
 Procedural textures in models/detail.js, dog.js and the rest of the code are made in code by
 this project and are not third-party assets. three.js (vendor/) is MIT, © three.js authors.
+
+## Sky
+
+Sky photographs for the real look's image-based light (real/light.js). All three are CC0 from
+Poly Haven, downloaded as the 1k .hdr on 20 Dec 2026 and rebuilt by `tools/sky/make.py` at 1024x512:
+turned so the sun side is at u = 0.5, lower half replaced by a flat ground
+bounce colour, brightness scaled so the sky half gives a white upward card radiance 1; the clear
+sky's sun disc and aureole (16° around it) are flattened to the brightness of the sky beside them.
+
+| File | Source | Author | License | Checked |
+| --- | --- | --- | --- | --- |
+| sky/clear.hdr (549 KB) | https://polyhaven.com/a/qwantani_afternoon_puresky | Greg Zaal (photography), Jarod Guest (processing) | CC0 | 2026-12-20 |
+| sky/overcast.hdr (724 KB) | https://polyhaven.com/a/kloofendal_overcast_puresky | Greg Zaal | CC0 | 2026-12-20 |
+| sky/dusk.hdr (748 KB) | https://polyhaven.com/a/qwantani_dusk_2_puresky | Greg Zaal (photography), Jarod Guest (processing) | CC0 | 2026-12-20 |
+
+## Textures
+
+Photographic PBR materials for the real look's ground, kerbs, walls and roofs (real/materials.js,
+district-ground.js, district-buildings.js). All are CC0 from ambientCG (author: Lennart Demes),
+downloaded as the 1K-JPG set on 20 Dec 2026 and rebuilt by `tools/textures/fetch.py`: halved to
+512 px, colour saved as WebP (`<name>_c.webp`), and the OpenGL normal map's x and y packed with
+the roughness map into one JPEG (`<name>_n.jpg`: red and green = normal, blue = roughness).
+Displacement and ambient occlusion maps are not used. `textures/set.json` lists the layers with
+their mean colours. The whole set is 1.7 MB.
+
+| File | Source | Author | License | Checked |
+| --- | --- | --- | --- | --- |
+| textures/asphalt_c.webp, asphalt_n.jpg | https://ambientcg.com/a/Asphalt020S | Lennart Demes (ambientCG) | CC0 | 2026-12-20 |
+| textures/slabs_c.webp, slabs_n.jpg | https://ambientcg.com/a/PavingStones133 | Lennart Demes (ambientCG) | CC0 | 2026-12-20 |
+| textures/gravel_c.webp, gravel_n.jpg | https://ambientcg.com/a/Ground091 | Lennart Demes (ambientCG) | CC0 | 2026-12-20 |
+| textures/soil_c.webp, soil_n.jpg | https://ambientcg.com/a/Ground103 | Lennart Demes (ambientCG) | CC0 | 2026-12-20 |
+| textures/grass_c.webp, grass_n.jpg | https://ambientcg.com/a/Grass004 | Lennart Demes (ambientCG) | CC0 | 2026-12-20 |
+| textures/concrete_c.webp, concrete_n.jpg | https://ambientcg.com/a/Concrete025 | Lennart Demes (ambientCG) | CC0 | 2026-12-20 |
+| textures/plaster_c.webp, plaster_n.jpg | https://ambientcg.com/a/Plaster001 | Lennart Demes (ambientCG) | CC0 | 2026-12-20 |
+| textures/rooftiles_c.webp, rooftiles_n.jpg | https://ambientcg.com/a/RoofingTiles014B | Lennart Demes (ambientCG) | CC0 | 2026-12-20 |
+| textures/bitumen_c.webp, bitumen_n.jpg | https://ambientcg.com/a/Asphalt028A | Lennart Demes (ambientCG) | CC0 | 2026-12-20 |
+
+## Models: trees, street props, cars
+
+Geometry, leaf textures, birch bark and far-view pictures are made by this project's own scripts
+(tools/blender/trees_atlas.py, trees.py, props.py, cars.py, play.py; rebuild with tools/blender/common_build.sh).
+The playground pieces, dog-park gear, fence and fountain (models/prop_play.glb, prop_park.glb) are modelled
+in tools/blender/play.py with vertex colours only: no outside source. The same goes for the dog toys, street
+dressing and the pieces of Adyliget park (models/prop_town.glb, prop_cuki.glb; tools/blender/pieces.py).
+Only the bark photographs below are third-party.
+
+| File | Source | Author | License | Checked |
+| --- | --- | --- | --- | --- |
+| models/tree_lime.webp, tree_shrub.webp (bark strip, left quarter) | https://polyhaven.com/a/bark_brown_02 | Rob Tuytel (Poly Haven) | CC0 | 2026-12-20 |
+| models/tree_maple.webp (bark strip) | https://polyhaven.com/a/trident_maple_bark | Poly Haven | CC0 | 2026-12-20 |
+| models/tree_cherry.webp (bark strip) | https://polyhaven.com/a/sakura_bark | Poly Haven | CC0 | 2026-12-20 |
+| models/tree_spruce.webp (bark strip) | https://polyhaven.com/a/pine_bark | Poly Haven | CC0 | 2026-12-20 |
+
+Changes: the 1k diffuse map was cropped to its left half, scaled to 256 x 1024 and pasted into the
+species atlas; no other maps of the sets are used.

@@ -1,0 +1,539 @@
+{
+ "parts": [
+  "base",
+  "short",
+  "part",
+  "bob",
+  "long",
+  "curls",
+  "tied",
+  "tail",
+  "bun",
+  "fringe",
+  "cap",
+  "hat",
+  "glasses",
+  "pigtails",
+  "beard"
+ ],
+ "man": {
+  "tris": [
+   2038,
+   880
+  ],
+  "parts": {
+   "short": [
+    176,
+    56
+   ],
+   "part": [
+    176,
+    56
+   ],
+   "bob": [
+    240,
+    88
+   ],
+   "long": [
+    272,
+    88
+   ],
+   "curls": [
+    176,
+    56
+   ],
+   "tied": [
+    176,
+    56
+   ],
+   "tail": [
+    90,
+    45
+   ],
+   "bun": [
+    36,
+    20
+   ],
+   "fringe": [
+    80,
+    24
+   ],
+   "cap": [
+    128,
+    28
+   ],
+   "hat": [
+    144,
+    40
+   ],
+   "glasses": [
+    38,
+    0
+   ],
+   "pigtails": [
+    48,
+    40
+   ],
+   "beard": [
+    86,
+    0
+   ]
+  },
+  "height": 1.8,
+  "joints": {
+   "grip": [
+    0.3534,
+    0.8363,
+    0.0061
+   ],
+   "head": [
+    0.0,
+    1.6525,
+    0.004
+   ],
+   "ankle": [
+    0.1134,
+    0.11,
+    -0.0108
+   ]
+  },
+  "clips": {
+   "Idle": {
+    "seconds": 3.0,
+    "loop": true,
+    "hip": 0.953
+   },
+   "Walk": {
+    "seconds": 1.1,
+    "loop": true,
+    "hip": 0.9495,
+    "metres": 1.182,
+    "speed": 1.075
+   },
+   "Jog": {
+    "seconds": 0.62,
+    "loop": true,
+    "hip": 0.9286,
+    "metres": 1.354,
+    "speed": 2.184
+   },
+   "ElderWalk": {
+    "seconds": 1.5,
+    "loop": true,
+    "hip": 0.941,
+    "metres": 0.725,
+    "speed": 0.483
+   },
+   "Seated": {
+    "seconds": 3.0,
+    "loop": true,
+    "hip": 0.5504
+   },
+   "Skate": {
+    "seconds": 1.2,
+    "loop": true,
+    "hip": 0.9508
+   },
+   "CrouchPet": {
+    "seconds": 1.0,
+    "loop": true,
+    "hip": 0.5608
+   },
+   "Startle": {
+    "seconds": 0.9,
+    "loop": false,
+    "hip": 0.954
+   }
+  }
+ },
+ "woman": {
+  "tris": [
+   2022,
+   880
+  ],
+  "parts": {
+   "short": [
+    176,
+    56
+   ],
+   "part": [
+    176,
+    56
+   ],
+   "bob": [
+    240,
+    88
+   ],
+   "long": [
+    272,
+    88
+   ],
+   "curls": [
+    176,
+    56
+   ],
+   "tied": [
+    176,
+    56
+   ],
+   "tail": [
+    90,
+    45
+   ],
+   "bun": [
+    36,
+    20
+   ],
+   "fringe": [
+    80,
+    24
+   ],
+   "cap": [
+    128,
+    28
+   ],
+   "hat": [
+    144,
+    40
+   ],
+   "glasses": [
+    38,
+    0
+   ],
+   "pigtails": [
+    48,
+    40
+   ],
+   "beard": [
+    86,
+    0
+   ]
+  },
+  "height": 1.66,
+  "joints": {
+   "grip": [
+    0.303,
+    0.7863,
+    0.005
+   ],
+   "head": [
+    0.0,
+    1.5225,
+    0.004
+   ],
+   "ankle": [
+    0.121,
+    0.103,
+    -0.01
+   ]
+  },
+  "clips": {
+   "Idle": {
+    "seconds": 3.0,
+    "loop": true,
+    "hip": 0.8706
+   },
+   "Walk": {
+    "seconds": 1.1,
+    "loop": true,
+    "hip": 0.8674,
+    "metres": 0.902,
+    "speed": 0.82
+   },
+   "Jog": {
+    "seconds": 0.62,
+    "loop": true,
+    "hip": 0.8483,
+    "metres": 1.24,
+    "speed": 2.001
+   },
+   "ElderWalk": {
+    "seconds": 1.5,
+    "loop": true,
+    "hip": 0.8596,
+    "metres": 0.663,
+    "speed": 0.442
+   },
+   "Seated": {
+    "seconds": 3.0,
+    "loop": true,
+    "hip": 0.5021
+   },
+   "Skate": {
+    "seconds": 1.2,
+    "loop": true,
+    "hip": 0.869
+   },
+   "CrouchPet": {
+    "seconds": 1.0,
+    "loop": true,
+    "hip": 0.5123
+   },
+   "Startle": {
+    "seconds": 0.9,
+    "loop": false,
+    "hip": 0.8715
+   }
+  }
+ },
+ "elder": {
+  "tris": [
+   2058,
+   880
+  ],
+  "parts": {
+   "short": [
+    176,
+    56
+   ],
+   "part": [
+    176,
+    56
+   ],
+   "bob": [
+    240,
+    88
+   ],
+   "long": [
+    272,
+    88
+   ],
+   "curls": [
+    176,
+    56
+   ],
+   "tied": [
+    176,
+    56
+   ],
+   "tail": [
+    90,
+    45
+   ],
+   "bun": [
+    36,
+    20
+   ],
+   "fringe": [
+    80,
+    24
+   ],
+   "cap": [
+    128,
+    28
+   ],
+   "hat": [
+    144,
+    40
+   ],
+   "glasses": [
+    38,
+    0
+   ],
+   "pigtails": [
+    48,
+    40
+   ],
+   "beard": [
+    86,
+    0
+   ]
+  },
+  "height": 1.68,
+  "joints": {
+   "grip": [
+    0.3196,
+    0.7958,
+    0.0757
+   ],
+   "head": [
+    0.0,
+    1.5415,
+    0.1245
+   ],
+   "ankle": [
+    0.108,
+    0.1006,
+    -0.0101
+   ]
+  },
+  "clips": {
+   "Idle": {
+    "seconds": 3.0,
+    "loop": true,
+    "hip": 0.8643
+   },
+   "Walk": {
+    "seconds": 1.1,
+    "loop": true,
+    "hip": 0.861,
+    "metres": 0.892,
+    "speed": 0.811
+   },
+   "Jog": {
+    "seconds": 0.62,
+    "loop": true,
+    "hip": 0.8417,
+    "metres": 1.226,
+    "speed": 1.977
+   },
+   "ElderWalk": {
+    "seconds": 1.5,
+    "loop": true,
+    "hip": 0.8532,
+    "metres": 0.657,
+    "speed": 0.438
+   },
+   "Seated": {
+    "seconds": 3.0,
+    "loop": true,
+    "hip": 0.5032
+   },
+   "Skate": {
+    "seconds": 1.2,
+    "loop": true,
+    "hip": 0.8635
+   },
+   "CrouchPet": {
+    "seconds": 1.0,
+    "loop": true,
+    "hip": 0.5111
+   },
+   "Startle": {
+    "seconds": 0.9,
+    "loop": false,
+    "hip": 0.8652
+   }
+  }
+ },
+ "child": {
+  "tris": [
+   1798,
+   880
+  ],
+  "parts": {
+   "short": [
+    176,
+    56
+   ],
+   "part": [
+    176,
+    56
+   ],
+   "bob": [
+    240,
+    88
+   ],
+   "long": [
+    272,
+    88
+   ],
+   "curls": [
+    176,
+    56
+   ],
+   "tied": [
+    176,
+    56
+   ],
+   "tail": [
+    90,
+    45
+   ],
+   "bun": [
+    36,
+    20
+   ],
+   "fringe": [
+    80,
+    24
+   ],
+   "cap": [
+    128,
+    28
+   ],
+   "hat": [
+    144,
+    40
+   ],
+   "glasses": [
+    38,
+    0
+   ],
+   "pigtails": [
+    48,
+    40
+   ],
+   "beard": [
+    86,
+    0
+   ]
+  },
+  "height": 1.15,
+  "joints": {
+   "grip": [
+    0.2226,
+    0.5434,
+    0.0026
+   ],
+   "head": [
+    0.0,
+    1.0375,
+    0.004
+   ],
+   "ankle": [
+    0.0778,
+    0.0775,
+    -0.0069
+   ]
+  },
+  "clips": {
+   "Idle": {
+    "seconds": 3.0,
+    "loop": true,
+    "hip": 0.5342
+   },
+   "Walk": {
+    "seconds": 1.1,
+    "loop": true,
+    "hip": 0.5321,
+    "metres": 0.581,
+    "speed": 0.528
+   },
+   "Jog": {
+    "seconds": 0.62,
+    "loop": true,
+    "hip": 0.5206,
+    "metres": 0.746,
+    "speed": 1.203
+   },
+   "ElderWalk": {
+    "seconds": 1.5,
+    "loop": true,
+    "hip": 0.5274,
+    "metres": 0.307,
+    "speed": 0.205
+   },
+   "Seated": {
+    "seconds": 3.0,
+    "loop": true,
+    "hip": 0.3073
+   },
+   "Skate": {
+    "seconds": 1.2,
+    "loop": true,
+    "hip": 0.5367
+   },
+   "CrouchPet": {
+    "seconds": 1.0,
+    "loop": true,
+    "hip": 0.317
+   },
+   "Startle": {
+    "seconds": 0.9,
+    "loop": false,
+    "hip": 0.5347
+   }
+  }
+ }
+}

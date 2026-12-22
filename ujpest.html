@@ -1,7 +1,11 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dachshund Park | Újpest</title><link rel="icon" href="data:,">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover"><title>Dachshund Park | Újpest</title><link rel="icon" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#1a301f"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
 <style>
 body{margin:0;overflow:hidden;background:#15141a;color:#fff9df;font:600 14px system-ui}
 canvas{display:block}
+/* Phones: never let an off-screen label widen the page (it zoomed the whole game out and pushed the HUD off screen). */
+html,body{overflow:hidden;overscroll-behavior:none;width:100%;height:100%}
+/* Out of the page flow, so a phone never widens (zooms out) the page to fit the game canvas. */
+body>canvas{position:fixed;top:0;left:0}
 button{font:inherit;color:inherit}
 kbd{font:600 12px system-ui;letter-spacing:2px;color:#293528;background:#fff8e4;padding:4px 8px;border-radius:6px;box-shadow:0 2px #cdbfa3}
 #veil{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:#15141a;color:#fff9df;font-size:16px;opacity:0;pointer-events:none;transition:opacity .25s}
@@ -28,17 +32,18 @@ kbd{font:600 12px system-ui;letter-spacing:2px;color:#293528;background:#fff8e4;
 #credit{position:fixed;bottom:2px;left:22px;font:10px system-ui;color:#fff;text-shadow:0 1px 3px #000;background:#142e2077}
 @media(max-width:550px){#hill-hud aside{font-size:11px;gap:5px;left:8px}kbd{font-size:10px;padding:4px}#treats{right:8px;padding:6px 12px}}
 @media(max-width:640px){#ujpest-hud header,#ujpest-hud footer{font-size:11px;gap:6px;left:5px}#ujpest-hud footer{bottom:68px}}
-</style>  <script type="module" crossorigin src="./assets/three.module-Cc89sAS5.js"></script>
-  <script type="module" crossorigin src="./assets/main-DO8fFQBf.js"></script>
+</style>  <script type="module" crossorigin src="./assets/three.module-BkRgOxem.js"></script>
+  <script type="module" crossorigin src="./assets/quality-D2t1Wk0g.js"></script>
+  <script type="module" crossorigin src="./assets/main-DUYaeayr.js"></script>
 </head>
 <body>
-<div id="hill-hud" hidden><aside><span><kbd>WASD</kbd> or click</span> <span class="sprint"><kbd>Space</kbd> Sprint</span></aside>
-<div id="treats" aria-label="Treats" aria-live="polite"><svg width="26" height="22" viewBox="0 0 32 26" aria-hidden="true"><path transform="rotate(-29 16 13)" fill="#e69f48" stroke="#984d23" stroke-width="1.5" d="M8 9C8 3 0 5 2 10Q2 12 4 13C-2 17 6 23 8 17H24C26 23 34 17 28 13C34 9 26 3 24 9Z"/></svg><b id="count">0</b><span>/ 1</span></div>
-<button id="roll" type="button" hidden><kbd>Tap Space</kbd> Roll</button></div>
+<div id="hill-hud" hidden><aside><span data-t="hud.walk"><kbd>WASD</kbd> or click</span> <span class="sprint" data-t="hud.sprint"><kbd>Space</kbd> Sprint</span></aside>
+<div id="treats" aria-label="Treats" data-t-label="hud.treats" aria-live="polite"><svg width="26" height="22" viewBox="0 0 32 26" aria-hidden="true"><path transform="rotate(-29 16 13)" fill="#e69f48" stroke="#984d23" stroke-width="1.5" d="M8 9C8 3 0 5 2 10Q2 12 4 13C-2 17 6 23 8 17H24C26 23 34 17 28 13C34 9 26 3 24 9Z"/></svg><b id="count">0</b><span>/ 1</span></div>
+<button id="roll" type="button" hidden data-t="hud.rollhill"><kbd>Tap Space</kbd> Roll</button></div>
 <div id="ujpest-hud" hidden><header><span id="place">Újpest</span><span id="progress"></span><span id="sniffs"></span></header>
 <div id="toast" role="status"></div>
-<button id="roll-town" type="button" hidden><kbd>Tap Space</kbd> Roll down the hill</button>
-<footer><span><kbd>WASD</kbd> or click</span><span class="sprint"><kbd>Space</kbd> Sprint</span><span title="Or hold the middle mouse button and drag"><kbd>Q</kbd><kbd>E</kbd> Turn</span><button id="follow" type="button"><kbd>F</kbd> <span>Follow scent</span></button><button id="toggle" type="button"><kbd>M</kbd> Map</button><button id="night" type="button"><kbd>N</kbd> <span>Night</span></button></footer>
+<button id="roll-town" type="button" hidden data-t="hud.roll"><kbd>Tap Space</kbd> Roll down the hill</button>
+<footer><span data-t="hud.walk"><kbd>WASD</kbd> or click</span><span class="sprint" data-t="hud.sprint"><kbd>Space</kbd> Sprint</span><span title="Or hold the middle mouse button and drag" data-t-title="hud.turn.tip" data-t="hud.turn"><kbd>Q</kbd><kbd>E</kbd> Turn</span><button id="follow" type="button"><kbd>F</kbd> <span data-t="hud.follow">Follow scent</span></button><button id="toggle" type="button"><kbd>M</kbd> <span data-t="hud.map">Map</span></button><button id="night" type="button"><kbd>N</kbd> <span data-t="hud.night">Night</span></button></footer>
 <a id="credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a>
 <canvas id="map" width="1600" height="840"></canvas></div>
-<div id="veil" class="on">Loading Újpest…</div></body></html>
+<div id="veil" class="on" data-t="hud.loading">Loading Újpest…</div></body></html>
