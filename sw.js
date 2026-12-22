@@ -1,7 +1,7 @@
 // Offline play (installed from the browser's "Add to Home screen"). Pages are network-first, so a new
 // build shows up as soon as there is signal; everything else (hashed bundles, textures, icons) is
 // cache-first, kept from the first visit. Bump VERSION to drop old caches.
-const VERSION='dachshund-park-5'
+const VERSION='dachshund-park-6'
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(['./','./index.html','./manifest.webmanifest','./icon-192.png'])).catch(()=>{}));self.skipWaiting()})
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==VERSION).map(k=>caches.delete(k)))).then(()=>self.clients.claim())))
 self.addEventListener('fetch',e=>{
