@@ -36,7 +36,7 @@ the roughness map into one JPEG (`<name>_n.jpg`: red and green = normal, blue = 
 The displacement (depth) map is saved as `<name>_h.webp` and used since 22 Dec 2026 (spec 052): gap shade on
 computers, true relief near the camera on the strong tiers. Ambient occlusion maps are not used. `textures/set.json` lists the layers with
 their mean colours. The whole set is 3.9 MB
-(phones skip the depth maps, 1.1 MB). `paint`, `metal`, `rubber`, `court`, `slate`, `cloth`, `fur`, `grime` and `terrace` are turned to grey; the game colours them.
+(phones skip the depth maps, 1.1 MB). `paint`, `metal`, `rubber`, `court`, `slate`, `cloth`, `fur`, `grime`, `terrace`, `snow` and `trodden` are turned to grey; the game colours them.
 
 | File | Source | Author | License | Checked |
 | --- | --- | --- | --- | --- |
@@ -67,6 +67,9 @@ their mean colours. The whole set is 3.9 MB
 | textures/fur_c.webp, fur_n.jpg, fur_h.webp | https://ambientcg.com/a/Fabric084 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 | textures/grime_c.webp, grime_n.jpg, grime_h.webp | https://ambientcg.com/a/SurfaceImperfections014 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 | textures/canopy_c.webp, canopy_n.jpg, canopy_h.webp | https://ambientcg.com/a/Moss002 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/snow_c.webp, snow_n.jpg, snow_h.webp | https://ambientcg.com/a/Snow010A | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/trodden_c.webp, trodden_n.jpg, trodden_h.webp | https://ambientcg.com/a/Snow006 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| textures/ice_c.webp, ice_n.jpg, ice_h.webp | https://ambientcg.com/a/Ice003 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 | textures/terrace_c.webp, terrace_n.jpg, terrace_h.webp | https://ambientcg.com/a/Marble012 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 
 ## Models: trees, street props, cars

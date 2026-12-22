@@ -287,6 +287,39 @@
     0.0107
    ],
    "rough": 0.609
+  },
+  {
+   "name": "snow",
+   "asset": "Snow010A",
+   "use": "winter: snow on lawns and beds",
+   "mean": [
+    0.8348,
+    0.8348,
+    0.8348
+   ],
+   "rough": 0.712
+  },
+  {
+   "name": "trodden",
+   "asset": "Snow006",
+   "use": "winter: trodden snow on paths and Cuki's drive, slush by the kerb",
+   "mean": [
+    0.5819,
+    0.5819,
+    0.5819
+   ],
+   "rough": 0.51
+  },
+  {
+   "name": "ice",
+   "asset": "Ice003",
+   "use": "winter: frozen ponds",
+   "mean": [
+    0.0772,
+    0.109,
+    0.1106
+   ],
+   "rough": 0.14
   }
  ],
  "single": [
