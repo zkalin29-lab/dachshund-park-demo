@@ -39,17 +39,17 @@ kbd{font:600 12px system-ui;letter-spacing:2px;color:#293528;background:#fff8e4;
   <script type="module" crossorigin src="./assets/season-CTTXGO9R.js"></script>
   <script type="module" crossorigin src="./assets/festive-CgWS11qd.js"></script>
   <script type="module" crossorigin src="./assets/assets-CA7pD-ef.js"></script>
-  <script type="module" crossorigin src="./assets/main-C4LNcu1N.js"></script>
+  <script type="module" crossorigin src="./assets/main-WO3sNHQm.js"></script>
 </head>
 <body>
-<div id="hill-hud" hidden><aside><span><kbd>WASD</kbd> or click</span> <span class="sprint"><kbd>Space</kbd> Sprint</span></aside>
-<div id="treats" aria-label="Treats" aria-live="polite"><svg width="26" height="22" viewBox="0 0 32 26" aria-hidden="true"><path transform="rotate(-29 16 13)" fill="#e69f48" stroke="#984d23" stroke-width="1.5" d="M8 9C8 3 0 5 2 10Q2 12 4 13C-2 17 6 23 8 17H24C26 23 34 17 28 13C34 9 26 3 24 9Z"/></svg><b id="count">0</b><span>/ 1</span></div>
-<button id="roll" type="button" hidden><kbd>Tap Space</kbd> Roll</button></div>
-<div id="ujpest-hud" hidden><header><span id="place">Újpest</span><span id="progress"></span><span id="sniffs"></span><a id="cuki-link" href="https://zkalin29-lab.github.io/cuki-adyliget/" target="_blank" rel="noopener" title="Open Cuki's walk in Adyliget" style="color:inherit;text-underline-offset:3px;padding-left:12px;border-left:1px solid #fff4;pointer-events:auto">Cuki | Adyliget ↗</a></header>
+<div id="hill-hud" hidden><aside><span data-t="hud.walk"><kbd>WASD</kbd> or click</span> <span class="sprint" data-t="hud.sprint"><kbd>Space</kbd> Sprint</span></aside>
+<div id="treats" aria-label="Treats" data-t-label="hud.treats" aria-live="polite"><svg width="26" height="22" viewBox="0 0 32 26" aria-hidden="true"><path transform="rotate(-29 16 13)" fill="#e69f48" stroke="#984d23" stroke-width="1.5" d="M8 9C8 3 0 5 2 10Q2 12 4 13C-2 17 6 23 8 17H24C26 23 34 17 28 13C34 9 26 3 24 9Z"/></svg><b id="count">0</b><span>/ 1</span></div>
+<button id="roll" type="button" hidden data-t="hud.rollhill"><kbd>Tap Space</kbd> Roll</button></div>
+<div id="ujpest-hud" hidden><header><span id="place">Újpest</span><span id="progress"></span><span id="sniffs"></span><a id="cuki-link" href="https://zkalin29-lab.github.io/cuki-adyliget/" target="_blank" rel="noopener" title="Open Cuki's walk in Adyliget" data-t-title="hud.cuki.tip" style="color:inherit;text-underline-offset:3px;padding-left:12px;border-left:1px solid #fff4;pointer-events:auto">Cuki | Adyliget ↗</a></header>
 <div id="toast" role="status"></div>
-<button id="roll-town" type="button" hidden><kbd>Tap Space</kbd> Roll down the hill</button>
-<footer><span title="Move, or click where to go"><kbd>WASD</kbd> <span class="x">or click</span></span><span class="sprint" title="Sprint"><kbd>Space</kbd> <span class="x">Sprint</span></span><span title="Turn. Or hold the middle mouse button and drag"><kbd>Q</kbd><kbd>E</kbd> <span class="x">Turn</span></span><button id="follow" type="button"><kbd>F</kbd> <span>Follow scent</span></button><button id="toggle" type="button" title="Map"><kbd>M</kbd> <span class="x">Map</span></button><button id="night" type="button" title="Night and day"><kbd>N</kbd> <span class="x">Night</span></button></footer>
+<button id="roll-town" type="button" hidden data-t="hud.roll"><kbd>Tap Space</kbd> Roll down the hill</button>
+<footer><span title="Move, or click where to go" data-t-title="hud.walk.tip"><kbd>WASD</kbd> <span class="x" data-t="hud.walk.label">or click</span></span><span class="sprint" title="Sprint" data-t-title="hud.sprint.label"><kbd data-t="k.space">Space</kbd> <span class="x" data-t="hud.sprint.label">Sprint</span></span><span title="Turn. Or hold the middle mouse button and drag" data-t-title="hud.turn.fulltip"><kbd>Q</kbd><kbd>E</kbd> <span class="x" data-t="hud.turn.label">Turn</span></span><button id="follow" type="button"><kbd>F</kbd> <span data-t="hud.follow">Follow scent</span></button><button id="toggle" type="button" title="Map" data-t-title="hud.map"><kbd>M</kbd> <span class="x" data-t="hud.map">Map</span></button><button id="night" type="button" title="Night and day" data-t-title="c.n"><kbd>N</kbd> <span class="x" data-t="hud.night">Night</span></button></footer>
 <a id="credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a>
 <canvas id="map" width="1600" height="840"></canvas></div>
-<div id="veil" class="on">Loading Újpest…</div>
+<div id="veil" class="on" data-t="hud.loading">Loading Újpest…</div>
 <script>/* a bundle that cannot be fetched: offer another try (start.js covers what loads later) */addEventListener('error',function(e){if(e.target.tagName!=='SCRIPT')return;var v=document.querySelector('#veil');v.className='on';v.innerHTML='<div style="text-align:center">The game could not load. Check your connection and try again.<br><br><button type="button" onclick="location.reload()" style="padding:10px 18px;border-radius:14px;border:0;background:#f0b545;color:#3d2612;font:600 15px system-ui">Try again</button></div>'},true)</script></body></html>
