@@ -12,6 +12,12 @@ with the source page, the author, the license and the date it was checked (see d
 Procedural textures in models/detail.js, dog.js and the rest of the code are made in code by
 this project and are not third-party assets. three.js (vendor/) is MIT, © three.js authors.
 
+## Animation
+
+| File | Source | Author | License | Checked |
+| --- | --- | --- | --- | --- |
+| clips Talk, SitDown, SitTalk and StandUp in models/person_*.glb | [Universal Animation Library, Standard](https://quaternius.itch.io/universal-animation-library), fitted to our skeleton by tools/people-clips.py | Quaternius | CC0 (the pack's License.txt) | 23 Dec 2026 |
+
 ## Sky
 
 Sky photographs for the real look's image-based light (real/light.js). All three are CC0 from
