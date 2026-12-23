@@ -32,12 +32,24 @@ kbd{font:600 12px system-ui;letter-spacing:2px;color:#293528;background:#fff8e4;
 #credit{position:fixed;bottom:2px;left:22px;font:10px system-ui;color:#fff;text-shadow:0 1px 3px #000;background:#142e2077}
 @media(max-width:550px){#hill-hud aside{font-size:11px;gap:5px;left:8px}kbd{font-size:10px;padding:4px}#treats{right:8px;padding:6px 12px}}
 @media(max-width:640px){#ujpest-hud header,#ujpest-hud footer{font-size:11px;gap:6px;left:5px}#ujpest-hud footer{bottom:68px}}
-</style>  <script type="module" crossorigin src="./assets/three.module-eNOl6Rxa.js"></script>
+/* Tutu's room */
+body.at-home>:not(canvas,#room-hud,#veil,script,style){display:none!important}
+#room-hud header,#room-hud footer{position:fixed;left:max(16px,env(safe-area-inset-left));display:flex;align-items:center;gap:8px;pointer-events:none}
+#room-hud header{top:max(16px,env(safe-area-inset-top));padding:10px 15px;background:#1c1712d9;border:1px solid #fff3;border-radius:26px}
+#room-hud footer{bottom:max(16px,env(safe-area-inset-bottom));right:16px;flex-wrap:wrap}
+#room-hud button{pointer-events:auto;min-height:44px;padding:8px 15px;border-radius:24px;border:1px solid #fff3;background:#1c1712d9;cursor:pointer}
+#room-hud button:hover{background:#3a2c20e6}#room-hud button:focus-visible{outline:2px solid #ffd79a;outline-offset:2px}
+#room-hud #room-walk{background:#72263b}#room-hud kbd{font:650 12px system-ui;letter-spacing:1px;padding:3px 6px;border-radius:5px;box-shadow:none;margin-right:4px}
+#room-note{position:fixed;top:76px;left:0;right:0;margin:auto;width:fit-content;max-width:88vw;padding:10px 18px;border-radius:22px;background:#fff7df;color:#57382b;opacity:0;transition:opacity .35s;pointer-events:none}
+#room-note.on{opacity:1}
+body.touch #room-hud kbd{display:none}@media(pointer:coarse){#room-hud kbd{display:none}}
+@media(max-width:640px){#room-hud footer{left:10px;right:10px;gap:6px}#room-hud button{padding:8px 12px;font-size:13px}}
+</style>  <script type="module" crossorigin src="./assets/three.module-CkHqKkgx.js"></script>
   <script type="module" crossorigin src="./assets/quality-a5z0K375.js"></script>
+  <script type="module" crossorigin src="./assets/assets-BLT1hzqe.js"></script>
   <script type="module" crossorigin src="./assets/season-D05jRqsI.js"></script>
   <script type="module" crossorigin src="./assets/festive--SiDRPut.js"></script>
-  <script type="module" crossorigin src="./assets/assets-C950u3dp.js"></script>
-  <script type="module" crossorigin src="./assets/main-CXImjOeF.js"></script>
+  <script type="module" crossorigin src="./assets/main-R2AY65yJ.js"></script>
 </head>
 <body>
 <div id="hill-hud" hidden><aside><span data-t="hud.walk"><kbd>WASD</kbd> or click</span> <span class="sprint" data-t="hud.sprint"><kbd>Space</kbd> Sprint</span></aside>
@@ -49,4 +61,6 @@ kbd{font:600 12px system-ui;letter-spacing:2px;color:#293528;background:#fff8e4;
 <footer><span data-t="hud.walk"><kbd>WASD</kbd> or click</span><span class="sprint" data-t="hud.sprint"><kbd>Space</kbd> Sprint</span><span title="Or hold the middle mouse button and drag" data-t-title="hud.turn.tip" data-t="hud.turn"><kbd>Q</kbd><kbd>E</kbd> Turn</span><button id="follow" type="button"><kbd>F</kbd> <span data-t="hud.follow">Follow scent</span></button><button id="toggle" type="button"><kbd>M</kbd> <span data-t="hud.map">Map</span></button><button id="night" type="button"><kbd>N</kbd> <span data-t="hud.night">Night</span></button></footer>
 <a id="credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a>
 <canvas id="map" width="1600" height="840"></canvas></div>
-<div id="veil" class="on" data-t="hud.loading">Loading Újpest…</div></body></html>
+<div id="room-hud" hidden><header><span data-t="home.asleep">Shh, Tutu is asleep</span></header><div id="room-note" role="status"></div>
+<footer><button id="room-sniff" type="button"><kbd>F</kbd><span data-t="home.sniff">Sniff out the Christmas tree</span></button><button id="room-walk" type="button"><kbd>O</kbd><span data-t="home.walk">Go for a walk</span></button><button id="room-pet" type="button"><kbd>E</kbd><span data-t="home.pet">Stroke Tutu</span></button><button id="room-lights" type="button"><kbd>N</kbd><span data-t="home.dark">Lights off</span></button><button id="room-sound" type="button"><kbd>U</kbd><span data-t="s.on">Sound on</span></button></footer></div>
+<div id="veil" class="on" data-t="hud.loading">Loading Újpest…</div></body></html>
