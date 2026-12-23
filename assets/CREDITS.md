@@ -90,6 +90,7 @@ by models/surface.js. Of the model files, only the bark and leaf photographs bel
 | models/tree_spruce.webp (bark strip) | https://polyhaven.com/a/pine_bark | Poly Haven | CC0 | 2026-12-20 |
 | models/tree_lime.webp, tree_shrub.webp (leaves) | https://ambientcg.com/a/LeafSet024 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 | models/tree_maple.webp (leaves) | https://ambientcg.com/a/LeafSet010 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| models/tree_plane.webp (leaves; the bark is drawn) | https://ambientcg.com/a/LeafSet010 | Lennart Demes (ambientCG) | CC0 | 2026-12-23 |
 | models/tree_birch.webp (leaves) | https://ambientcg.com/a/LeafSet014 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 | models/tree_cherry.webp (leaves) | https://ambientcg.com/a/LeafSet022 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 | models/tree_spruce.webp (leaves) | https://ambientcg.com/a/LeafSet019 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
