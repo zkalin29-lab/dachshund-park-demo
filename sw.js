@@ -77,7 +77,7 @@ async function page(e){
  if(!a)return html(WAITING)
  if(a.fresh){if(!a.ok)return a.res;e.waitUntil(keepPage(a.text).catch(()=>{}));return html(a.text)}
  await(await store()).put(TAB+e.resultingClientId,new Response('')).catch(()=>{})
- return html(a.text)
+ return html(a.text.replace('<head>','<head><script>SAVED=1</script>')) // no early downloads by a thread the line above does not know (tools/start-screen.js)
 }
 async function file(e){
  const req=e.request,c=await store(),hit=await c.match(req);if(hit)return hit
