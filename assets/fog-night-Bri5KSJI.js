@@ -29,4 +29,4 @@ import{C as w,am as T,g as k,p as $,V as z,a as q}from"./assets-CP3eNAOY.js";imp
    c+=lit*.32*(.55+.9*wisp);
   }
   return c;
- }`,te=n=>n*k.lerp(F("filmGrade")?14:H?25:46,30,A?m.fog.value:0);export{R as A,B as C,ee as a,Z as b,h as c,te as d,J as f,f as k,X as l,V as m,Q as p};
+ }`,te=n=>n*k.lerp(F("filmGrade")?14:H?25:46,30,A?m.fog.value:0);export{R as A,B as C,h as a,ee as b,Z as c,te as d,J as f,f as k,X as l,V as m,Q as p};
