@@ -103,3 +103,8 @@ by models/surface.js. Of the model files, only the bark and leaf photographs bel
 
 Changes: the 1k diffuse map was cropped to its left half, scaled to 256 x 1024 and pasted into the
 species atlas; no other maps of the sets are used.
+
+## Fonts
+
+`fonts/ui-latin.woff2`, `fonts/ui-latin-ext.woff2`: Archivo by Omnibus-Type, https://github.com/Omnibus-Type/Archivo, SIL Open Font License 1.1
+(not CC0; http://scripts.sil.org/OFL). Cut down to the English and Hungarian letters, widths 75 to 100 and weights 400 to 800.
