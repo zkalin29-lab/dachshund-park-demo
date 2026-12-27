@@ -83,7 +83,8 @@ their mean colours. The whole set is 3.9 MB
 Geometry, birch bark and far-view pictures are made by this project's own scripts
 (tools/blender/trees_atlas.py, trees.py, props.py, cars.py, play.py; rebuild with tools/blender/common_build.sh).
 The playground pieces, dog-park gear, fence and fountain (models/prop_play.glb, prop_park.glb) are modelled
-in tools/blender/play.py with vertex colours only: no outside source. The same goes for the dog toys, street
+in tools/blender/play.py with vertex colours only: no outside source. The same goes for the giant and the dog blimp (models/fog-giant.bin,
+dog-blimp.bin, textures/giant_hide.webp; tools/eggs), the dog toys, street
 dressing and the pieces of Adyliget park (models/prop_town.glb, prop_cuki.glb; tools/blender/pieces.py).
 In the game the props also take the photo materials above (wood, paint, metal, rock, rubber, concrete), laid on
 by models/surface.js. Of the model files, only the bark and leaf photographs below are third-party.
