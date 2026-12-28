@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover"><title>Kicsi / Klauzál tér</title><meta name="description" content="Walk Kicsi, a white komondor, round Klauzál tér in Budapest, with a little dachshund at her heels."><link rel="icon" href="data:,"><meta name="theme-color" content="#3a2418"><meta name="mobile-web-app-capable" content="yes">
+<style>
+body{--journal-ink:#3a2418;margin:0;overflow:hidden;background:#15141a;color:#fff9df;font:600 14px system-ui}
+canvas{display:block}
+/* Out of the page flow, so a phone never widens (zooms out) the page to fit the game canvas. */
+html,body{overflow:hidden;overscroll-behavior:none;width:100%;height:100%}body>canvas{position:fixed;top:0;left:0}
+button{font:inherit;color:inherit}
+#veil{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:#15141a;color:#fff9df;font-size:16px;opacity:0;pointer-events:none;transition:opacity .25s}
+#veil.on{opacity:1;pointer-events:auto}
+#ujpest-hud header,#ujpest-hud footer{position:fixed;left:16px;display:flex;align-items:center;gap:12px;padding:10px 15px;background:#3a2418e6;box-shadow:0 4px 16px #2c260f24;border:1px solid #fff4;border-radius:26px}
+#ujpest-hud header{top:16px;box-sizing:border-box;flex-wrap:wrap;row-gap:4px;max-width:calc(100vw - 326px)}#ujpest-hud header>*{white-space:nowrap}#ujpest-hud footer{bottom:16px;font-size:12px}
+#ujpest-hud button{background:none;border:none;cursor:pointer;padding:0}
+kbd{font:650 12px system-ui;letter-spacing:1px;color:#3a2418;background:#fff8e4;padding:3px 6px;border-radius:5px}
+#goal{color:#ffd9a0}#sniffs{color:#ffe7a6;white-space:nowrap}
+#demo[aria-pressed=true]{color:#ffd9a0}
+#park-link{color:#fff9df;text-underline-offset:3px;padding-left:12px;border-left:1px solid #fff4}
+#toast{position:fixed;top:72px;left:0;right:0;margin:auto;width:fit-content;max-width:min(560px,90vw);padding:10px 18px;border-radius:22px;background:#fff7df;color:#57382b;box-shadow:0 4px 16px #2c260f33;opacity:0;transition:opacity .3s,transform .3s;pointer-events:none;text-align:center}
+#toast.on{opacity:1}
+#credit{position:fixed;bottom:2px;right:8px;font:10px system-ui;color:#fff;text-shadow:0 1px 3px #000}#credit a{color:inherit}
+/* Under 1100 px there is no side panel, but the round season buttons stand on the right. */
+@media(max-width:1099px){#ujpest-hud header{max-width:calc(100vw - 80px)}}
+@media(max-width:640px){#ujpest-hud header,#ujpest-hud footer{font-size:11px;gap:6px;left:5px}
+/* The line is wider than a phone: it wraps, and leaves the right edge to the round buttons. */
+#ujpest-hud header{flex-wrap:wrap;row-gap:2px;top:8px;max-width:calc(100vw - 62px);box-sizing:border-box}#ujpest-hud header>*{white-space:nowrap}#park-link{padding-left:0;border-left:0}#credit{left:8px;text-align:right}}
+#ujpest-hud header{max-width:calc(100vw - 80px)}
+body.touch #leap-button{display:none}
+#veil{text-align:center;padding:24px}
+</style>
+  <script type="module" crossorigin src="./assets/index-BszO-unt.js"></script>
+</head>
+<body>
+<div id="ujpest-hud"><header><span id="place">K9 · Klauzál tér 9</span><span id="goal">Kicsi’s walk</span></header>
+<div id="toast" role="status"></div>
+<footer><span><kbd>WASD</kbd> or click</span><span><kbd>Space</kbd> Sprint</span><span><kbd>Q</kbd><kbd>E</kbd> Turn</span><button id="bark" type="button"><kbd>B</kbd> Bark</button><button id="sniff" type="button"><kbd>V</kbd> Sniff</button><button id="photo-button" type="button"><kbd>P</kbd> Photo</button><button id="night" type="button"><kbd>N</kbd> <span>Night</span></button></footer>
+<span id="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a></span></div>
+<div id="veil" class="on">Loading Klauzál tér…</div></body></html>
