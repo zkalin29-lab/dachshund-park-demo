@@ -22,19 +22,64 @@ kbd{font:650 12px system-ui;letter-spacing:1px;color:#3a2418;background:#fff8e4;
 @media(max-width:640px){#ujpest-hud header,#ujpest-hud footer{font-size:11px;gap:6px;left:5px}
 /* The line is wider than a phone: it wraps, and leaves the right edge to the round buttons. */
 #ujpest-hud header{flex-wrap:wrap;row-gap:2px;top:8px;max-width:calc(100vw - 62px);box-sizing:border-box}#ujpest-hud header>*{white-space:nowrap}#park-link{padding-left:0;border-left:0}#credit{left:8px;text-align:right}}
-#ujpest-hud header{max-width:calc(100vw - 80px)}
-html{--ink:#3a2418;--gold:#ffc83a}
-.ui #veil{display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;text-align:left;background:var(--ink);color:#fff;font:700 40px/1 Walk,"Arial Narrow",system-ui,sans-serif;padding:0 24px max(40px,env(safe-area-inset-bottom))}
-.ui #veil i{display:block;width:100%;height:4px;margin:14px 0;background:#fff4}.ui #veil i::before{content:"";display:block;height:100%;background:var(--gold);transform-origin:0 0;transform:scaleX(var(--got,0))}.ui #veil small{font-size:16px}
-#veil{text-align:center;padding:24px}
-.ui #touch-dock button[data-id=sniff]{display:flex}.ui #touch-dock [data-id=go]{order:1}.ui #touch-dock [data-id=bark]{order:2}.ui #touch-dock [data-id=sniff]{order:3}.ui #touch-dock [data-id=menu]{order:4}
+/* The loading screen and the colours of the shared interface (ui.js). */
+html{--ink:#26333f;--gold:#ffb52e}
+.ui #veil{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;gap:14px;box-sizing:border-box;padding:0 24px max(34px,env(safe-area-inset-bottom));background:var(--ink);color:#fff;font:600 16px/1.3 Walk,"Arial Narrow",system-ui,sans-serif}
+.ui #veil b{font-size:clamp(64px,21vw,200px);font-weight:700;font-stretch:75%;line-height:.86;padding-bottom:.1em;letter-spacing:-.02em}
+.ui #veil i{height:4px;background:#ffffff38}.ui #veil i::before{content:"";display:block;height:100%;background:var(--gold);transform-origin:0 0;transform:scaleX(var(--got,0));transition:transform .4s}
+.ui #veil small{font-size:16px;font-variant-numeric:tabular-nums}
+.ui #veil p{margin:0;max-width:30em;font-size:20px;font-weight:500}.ui #veil button{align-self:flex-start;min-height:48px;padding:0 20px;border:0;border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:17px;cursor:pointer}
+.title #veil{overflow:hidden;gap:0;padding-bottom:max(30px,env(safe-area-inset-bottom))}
+.title #veil>*{position:relative;z-index:2}
+.title #veil>.scene{position:absolute;z-index:0;inset:0 0 auto;width:100%;height:68%;object-fit:cover;object-position:36% 60%;animation:title-in .6s both}
+.title #veil>.s1{animation:title-two 18s infinite both}.title #veil>.s2{animation:title-three 18s infinite both}
+.title #veil::after{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(transparent 48%,color-mix(in srgb,var(--ink) 62%,transparent) 58%,var(--ink) 67.5%)}
+.title #veil b{font-size:clamp(120px,41vw,260px);line-height:.8;padding-bottom:.08em;margin-left:-.03em}
+.title #veil p{margin:2px 0 26px;font-size:clamp(34px,10.5vw,60px);line-height:1;font-weight:600;font-stretch:75%}
+.title #veil i{margin-bottom:12px}
+@keyframes title-in{from{opacity:0}}
+@keyframes title-two{0%,31%{opacity:0}35%,96%{opacity:1}100%{opacity:0}}
+@keyframes title-three{0%,64%{opacity:0}68%,96%{opacity:1}100%{opacity:0}}
+@media(min-aspect-ratio:1/1){.title #veil{padding:0 calc(58% + 28px) max(26px,env(safe-area-inset-bottom)) max(28px,env(safe-area-inset-left))}
+.title #veil>.scene{inset:0 0 0 auto;width:58%;height:100%;object-position:50% 72%}.title #veil::after{background:linear-gradient(90deg,var(--ink) 42%,transparent 56%)}
+.title #veil b{font-size:clamp(84px,17vw,300px)}}
+@media(max-height:440px) and (min-aspect-ratio:1/1){.title #veil p{margin-bottom:16px;font-size:32px}}
+@media(prefers-reduced-motion:reduce){.title #veil>.s1,.title #veil>.s2{display:none}}
 </style>
-<script>document.documentElement.classList.add('ui')</script>
-  <script type="module" crossorigin src="./assets/index-CYjDa51V.js"></script>
+<script>document.documentElement.classList.add('ui');/* the browser's offer to install the game waits for its row in the menu (install.js) */addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.installOffer=e})</script>
+  <script type="module" crossorigin src="./assets/index-BVTN3mlM.js"></script>
 </head>
 <body>
-<div id="ujpest-hud"><header><span id="place">K9 · Klauzál tér 9</span><span id="sniffs">Treats</span></header>
+<div id="ujpest-hud"><header><span id="place">Klauzál tér</span><span id="goal" hidden></span><span id="sniffs" title="Biscuits found round the square"></span><a id="park-link" href="https://zkalin29-lab.github.io/dachshund-park-demo/" target="_blank" rel="noopener" title="Open Tutu's walk in Újpest">Tutu / Újpest ↗</a></header>
 <div id="toast" role="status"></div>
-<footer><span><kbd>WASD</kbd> or click</span><span><kbd>Space</kbd> Sprint</span><span><kbd>Q</kbd><kbd>E</kbd> Turn</span><button id="bark" type="button"><kbd>B</kbd> Bark</button><button id="sniff" type="button"><kbd>V</kbd> Sniff</button><button id="walk" type="button"><kbd>M</kbd> Sniff walk</button><button id="photo-button" type="button"><kbd>P</kbd> Photo</button><button id="night" type="button"><kbd>N</kbd> <span>Night</span></button></footer>
+<footer><span><kbd>WASD</kbd> <span>or click</span></span><span><kbd>Space</kbd> <span>Sprint</span></span><span title="Or hold the middle mouse button and drag"><kbd>Q</kbd><kbd>E</kbd> <span>Turn</span></span><button id="follow" type="button"><kbd>F</kbd> <span>Follow scent</span></button><button id="map-button" type="button"><kbd>M</kbd> <span>Map</span></button><button id="journal-button" type="button"><kbd>J</kbd> <span>Journal</span></button><button id="photo-button" type="button"><kbd>P</kbd> <span>Photo</span></button><button id="night" type="button"><kbd>N</kbd> <span>Night</span></button></footer>
 <span id="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a></span></div>
-<div id="veil" class="on"><b>Kicsi</b><i></i><small></small></div></body></html>
+<div id="veil" class="on"><b>Klauzál tér</b><i></i><small></small></div>
+<script>(function(){
+ var P={"name":"Kicsi","place":"Klauzál tér","winter":["./assets/start/kicsi/winter-1-garden.webp","./assets/start/kicsi/winter-2-playground.webp","./assets/start/kicsi/winter-3-pond.webp"],"green":["./assets/start/kicsi/green-1-garden.webp","./assets/start/kicsi/green-2-playground.webp"],"fonts":["./assets/fonts/ui-latin.woff2","./assets/fonts/ui-latin-ext.woff2"]},root=document.documentElement,q=new URLSearchParams(location.search),saved=null
+ if(!root.classList.contains('ui')||q.get('title')==='off')return
+ try{saved=localStorage.getItem('dachshund.lang')}catch(e){}
+ var hu=(q.get('lang')||(q.has('test')?'en':saved)||navigator.language||'').toLowerCase().indexOf('hu')===0
+ var veil=document.querySelector('#veil'),line=document.createElement('p'),season=q.get('season'),month=new Date().getMonth(),from=0
+ root.classList.add('title');root.lang=hu?'hu':'en'
+ veil.querySelector('b').textContent=P.name;line.textContent=P.place;veil.querySelector('b').after(line);veil.querySelector('small').textContent=hu?'Betöltés':'Loading'
+ if(window.FontFace)P.fonts.forEach(function(url,i){
+  var f=new FontFace('Walk','url("'+url+'") format("woff2")',{weight:'400 800',stretch:'75% 100%',display:'swap',unicodeRange:i?'U+150-151, U+170-171':'U+0-2AF, U+2000-22FF'})
+  document.fonts.add(f);if(!i)f.load().catch(function(){})
+ })
+ try{season=season||(q.has('test')?'summer':localStorage.getItem('dachshund.season'))}catch(e){}
+ var tree=month===11||!month&&new Date().getDate()<7,all=(season?season==='winter':false)?P.winter.filter(function(f){return tree||!/-(tree|friends)\./.test(f)}):P.green
+ var first=q.has('test')?0:Math.floor(Math.random()*all.length)
+
+ ;(function next(i){
+  if(i>2||!all.length)return
+  var img=new Image();img.alt='';img.className='scene s'+i
+  img.onload=function(){
+   var now=performance.now(),name=veil.querySelector('b');if(!name||!root.classList.contains('title'))return
+   if(!i)from=now
+   img.style.animationDelay=Math.round(from-now)+'ms';veil.insertBefore(img,name);veil.classList.add('seen');next(i+1)
+  }
+  img.src=all[(first+i*Math.ceil(all.length/3))%all.length]
+ })(0)
+})()
+</script></body></html>

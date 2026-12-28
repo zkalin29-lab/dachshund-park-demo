@@ -1,4 +1,4 @@
-import{t as T,j as J,f as U,d as Q,b as _,k as $,c as X,l as ee,a8 as te,F as q,B as oe,a2 as ae,h as se,m as ne,ab as N,M as O}from"./index-CYjDa51V.js";import{B as re,D as ie,A as ce,E as R,F as Z,G as fe}from"./area-DLdcBTfL.js";const le={list:null};location.search.startsWith("?test")&&(window.townPack=le);T.detail;(1+T.far)/2;const de={},he={pigeon:1.4,sparrow:1.8,crow:1.4,drake:1.4,hen:1.4},ue=`
+import{t as T,j as J,f as U,d as Q,b as _,k as $,c as X,l as ee,a8 as te,F as q,B as oe,a2 as ae,h as se,m as ne,ab as N,M as O}from"./index-BVTN3mlM.js";import{B as re,D as ie,A as ce,E as R,F as Z,G as fe}from"./area-DqVOcyxQ.js";const le={list:null};location.search.startsWith("?test")&&(window.townPack=le);T.detail;(1+T.far)/2;const de={},he={pigeon:1.4,sparrow:1.8,crow:1.4,drake:1.4,hen:1.4},ue=`
 attribute float aPart;attribute float aMix;uniform float uFolded;attribute vec4 iPose1;attribute vec4 iPose2;
 uniform vec3 uBodyP;uniform vec3 uHeadP;uniform vec3 uWingP;uniform vec3 uLegP;
 vec3 rx(vec3 v,float a){float c=cos(a),s=sin(a);return vec3(v.x,v.y*c-v.z*s,v.y*s+v.z*c);}

@@ -1,8 +1,0 @@
-import{W as g,t as v}from"./index-CYjDa51V.js";const s=document.createElement("div");s.id="fps";s.style.cssText="position:fixed;left:max(10px,env(safe-area-inset-left));bottom:calc(84px + env(safe-area-inset-bottom));z-index:40;padding:7px 10px;border-radius:10px;background:#101a12d9;color:#dff5c8;font:600 12px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre;pointer-events:none";document.body.append(s);let r=0,c=0,$=0,m=0,n=0,d=0,a=0,x=0,u=0,h=0;function F(i,w){var p;const t=performance.now();if(!r){if((p=document.querySelector("#veil"))!=null&&p.classList.contains("on"))return;r=t,c=t/1e3;return}if(i>2)return;if(n+=i,d++,h++,i>.05&&u++,n>=60){const f=1e3*n/d;m++,a||(a=f),x=f,n=d=0}if(t<$)return;$=t+500;const e=w(),o=g.now,l=Math.round((t-r)/1e3);s.textContent=`${e.fps.toFixed(0)} fps  ${e.avg.toFixed(0)} ms  slowest ${e.worst.toFixed(0)}
-over 50 ms: ${(100*u/h).toFixed(1)}%
-`+(a?`minute 1: ${a.toFixed(0)} ms, ${m}: ${x.toFixed(0)} ms
-`:"")+(o?`step ${o.steps} of ${o.most}: ${Math.round(o.scale*100)}%${o.glow?"":" no glow"}${o.halfShadow?" half shadow":""}${o.hair<1?` hair ${Math.round(o.hair*100)}%`:""}
-`:"")+`${e.render.join("×")}  ratio ${e.pixelRatio} of ${e.devicePixelRatio}
-${e.calls} draws  ${Math.round(e.triangles/1e3)}k  ${v.name}
-loaded ${c.toFixed(1)} s  played ${l/60|0}:${String(l%60).padStart(2,"0")}
-${e.gpu.slice(0,34)}`}export{F as readout};
