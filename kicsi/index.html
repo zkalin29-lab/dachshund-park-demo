@@ -23,14 +23,18 @@ kbd{font:650 12px system-ui;letter-spacing:1px;color:#3a2418;background:#fff8e4;
 /* The line is wider than a phone: it wraps, and leaves the right edge to the round buttons. */
 #ujpest-hud header{flex-wrap:wrap;row-gap:2px;top:8px;max-width:calc(100vw - 62px);box-sizing:border-box}#ujpest-hud header>*{white-space:nowrap}#park-link{padding-left:0;border-left:0}#credit{left:8px;text-align:right}}
 #ujpest-hud header{max-width:calc(100vw - 80px)}
-body.touch #leap-button{display:none}
+html{--ink:#3a2418;--gold:#ffc83a}
+.ui #veil{display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;text-align:left;background:var(--ink);color:#fff;font:700 40px/1 Walk,"Arial Narrow",system-ui,sans-serif;padding:0 24px max(40px,env(safe-area-inset-bottom))}
+.ui #veil i{display:block;width:100%;height:4px;margin:14px 0;background:#fff4}.ui #veil i::before{content:"";display:block;height:100%;background:var(--gold);transform-origin:0 0;transform:scaleX(var(--got,0))}.ui #veil small{font-size:16px}
 #veil{text-align:center;padding:24px}
+.ui #touch-dock button[data-id=sniff]{display:flex}.ui #touch-dock [data-id=go]{order:1}.ui #touch-dock [data-id=bark]{order:2}.ui #touch-dock [data-id=sniff]{order:3}.ui #touch-dock [data-id=menu]{order:4}
 </style>
-  <script type="module" crossorigin src="./assets/index-BszO-unt.js"></script>
+<script>document.documentElement.classList.add('ui')</script>
+  <script type="module" crossorigin src="./assets/index-C49dJtBZ.js"></script>
 </head>
 <body>
-<div id="ujpest-hud"><header><span id="place">K9 · Klauzál tér 9</span><span id="goal">Kicsi’s walk</span></header>
+<div id="ujpest-hud"><header><span id="place">K9 · Klauzál tér 9</span><span id="sniffs">Treats</span></header>
 <div id="toast" role="status"></div>
-<footer><span><kbd>WASD</kbd> or click</span><span><kbd>Space</kbd> Sprint</span><span><kbd>Q</kbd><kbd>E</kbd> Turn</span><button id="bark" type="button"><kbd>B</kbd> Bark</button><button id="sniff" type="button"><kbd>V</kbd> Sniff</button><button id="photo-button" type="button"><kbd>P</kbd> Photo</button><button id="night" type="button"><kbd>N</kbd> <span>Night</span></button></footer>
+<footer><span><kbd>WASD</kbd> or click</span><span><kbd>Space</kbd> Sprint</span><span><kbd>Q</kbd><kbd>E</kbd> Turn</span><button id="bark" type="button"><kbd>B</kbd> Bark</button><button id="sniff" type="button"><kbd>V</kbd> Sniff</button><button id="walk" type="button"><kbd>M</kbd> Sniff walk</button><button id="photo-button" type="button"><kbd>P</kbd> Photo</button><button id="night" type="button"><kbd>N</kbd> <span>Night</span></button></footer>
 <span id="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a></span></div>
-<div id="veil" class="on">Loading Klauzál tér…</div></body></html>
+<div id="veil" class="on"><b>Kicsi</b><i></i><small></small></div></body></html>
