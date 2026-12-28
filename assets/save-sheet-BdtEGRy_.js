@@ -1,4 +1,4 @@
-import{L as e,l as C}from"./phone-DIyDxXcV.js";import{o as M,c as O,z as S,A as z,B as w,C as $,h as E,D as B,E as K,g as A,F as L,G as I,H as N,I as U,J as D}from"./season-veaDTGrc.js";import{F as h}from"./main-BHxjaAgs.js";import"./assets-CvUFTbwI.js";import"./again-CoQyo1t2.js";const V=`
+import{L as e,l as C}from"./phone-DIyDxXcV.js";import{o as M,c as O,z as S,A as z,B as w,C as $,h as E,D as B,E as K,g as A,F as L,G as I,H as N,I as U,J as D}from"./season-veaDTGrc.js";import{F as h}from"./main-CIbL2fs_.js";import"./assets-CvUFTbwI.js";import"./again-CoQyo1t2.js";const V=`
 #saves{position:fixed;inset:0;z-index:14;display:flex;align-items:flex-end;justify-content:center;background:color-mix(in srgb,var(--ink) 55%,transparent);color:var(--ink);font:500 17px/1.4 ${h}}
 #saves[hidden]{display:none}
 #saves .sheet{box-sizing:border-box;width:100%;max-height:92dvh;overflow:auto;background:var(--paper);padding:22px max(24px,var(--edge-r)) calc(22px + var(--foot)) max(24px,var(--edge))}
