@@ -47,12 +47,12 @@ html{--ink:#26333f;--gold:#ffb52e}
 @media(prefers-reduced-motion:reduce){.title #veil>.s1,.title #veil>.s2{display:none}}
 </style>
 <script>document.documentElement.classList.add('ui');/* the browser's offer to install the game waits for its row in the menu (install.js) */addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.installOffer=e})</script>
-  <script type="module" crossorigin src="./assets/index-CDkt-_Ht.js"></script>
+  <script type="module" crossorigin src="./assets/index-ULtNzvcY.js"></script>
 </head>
 <body>
-<div id="ujpest-hud"><header><span id="place">Klauzál tér</span><span id="goal" hidden></span><span id="sniffs" title="Biscuits found round the square"></span><a id="park-link" href="https://zkalin29-lab.github.io/dachshund-park-demo/" target="_blank" rel="noopener" title="Open Tutu's walk in Újpest">Tutu / Újpest ↗</a></header>
+<div id="ujpest-hud"><header><span id="place">Klauzál tér</span><span id="goal" hidden></span><span id="sniffs" title="Biscuits found round the square" data-t-title="p.biscuits"></span><a id="park-link" href="https://zkalin29-lab.github.io/dachshund-park-demo/" target="_blank" rel="noopener" title="Open Tutu's walk in Újpest" data-t-title="p.tutu">Tutu / Újpest ↗</a></header>
 <div id="toast" role="status"></div>
-<footer><span><kbd>WASD</kbd> <span>or click</span></span><span><kbd>Space</kbd> <span>Sprint</span></span><span title="Or hold the middle mouse button and drag"><kbd>Q</kbd><kbd>E</kbd> <span>Turn</span></span><button id="follow" type="button"><kbd>F</kbd> <span>Let her lead</span></button><button id="map-button" type="button"><kbd>M</kbd> <span>Map</span></button><button id="journal-button" type="button"><kbd>J</kbd> <span>Journal</span></button><button id="photo-button" type="button"><kbd>P</kbd> <span>Photo</span></button><button id="night" type="button"><kbd>N</kbd> <span>Night</span></button></footer>
+<footer><span><kbd>WASD</kbd> <span data-t="hud.walk.label">or click</span></span><span><kbd data-t="k.space">Space</kbd> <span data-t="hud.sprint.label">Sprint</span></span><span title="Or hold the middle mouse button and drag" data-t-title="hud.turn.tip"><kbd>Q</kbd><kbd>E</kbd> <span data-t="hud.turn.label">Turn</span></span><button id="follow" type="button"><kbd>F</kbd> <span data-t="p.lead">Let her lead</span></button><button id="map-button" type="button"><kbd>M</kbd> <span>Map</span></button><button id="journal-button" type="button"><kbd>J</kbd> <span data-t="hud.journal">Journal</span></button><button id="photo-button" type="button"><kbd>P</kbd> <span data-t="hud.photo">Photo</span></button><button id="night" type="button"><kbd>N</kbd> <span>Night</span></button></footer>
 <span id="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a></span></div>
 <div id="veil" class="on"><b>Klauzál tér</b><i></i><small></small></div>
 <script>(function(){
@@ -62,7 +62,7 @@ html{--ink:#26333f;--gold:#ffb52e}
  var hu=(q.get('lang')||(q.has('test')?'en':saved)||navigator.language||'').toLowerCase().indexOf('hu')===0
  var veil=document.querySelector('#veil'),line=document.createElement('p'),season=q.get('season'),month=new Date().getMonth(),from=0
  root.classList.add('title');root.lang=hu?'hu':'en'
- veil.querySelector('b').textContent=P.name;line.textContent=P.place;veil.querySelector('b').after(line);veil.querySelector('small').textContent=hu?'Betöltés':'Loading'
+ veil.querySelector('b').textContent=(hu?P.hu[0]:P.name);line.textContent=(hu?P.hu[1]:P.place);veil.querySelector('b').after(line);veil.querySelector('small').textContent=hu?'Betöltés':'Loading'
  if(window.FontFace)P.fonts.forEach(function(url,i){
   var f=new FontFace('Walk','url("'+url+'") format("woff2")',{weight:'400 800',stretch:'75% 100%',display:'swap',unicodeRange:i?'U+150-151, U+170-171':'U+0-2AF, U+2000-22FF'})
   document.fonts.add(f);if(!i)f.load().catch(function(){})
