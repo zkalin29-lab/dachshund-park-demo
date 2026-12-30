@@ -16,7 +16,8 @@ this project and are not third-party assets. three.js (vendor/) is MIT, © three
 
 | File | Source | Author | License | Checked |
 | --- | --- | --- | --- | --- |
-| tools/blender/bodies/man.glb (a pattern to build over, not in the game) | [MakeHuman base mesh and shape targets](https://github.com/makehumancommunity/mpfb2), put on our skeleton by tools/blender/real_bodies.py | MakeHuman community | CC0 (LICENSE.ASSETS.md) | 30 Dec 2026 |
+| tools/blender/bodies/man, woman, elder, child.glb (patterns to build over, not in the game) | [MakeHuman base mesh and shape targets](https://github.com/makehumancommunity/mpfb2), put on our skeleton by tools/blender/real_bodies.py | MakeHuman community | CC0 (LICENSE.ASSETS.md) | 30 Dec 2026 |
+| models/prop_fine_statues.glb | Project-built sculpture and rock models; posed and reduced man/elder patterns above | MakeHuman community (CC0 patterns), project (sculpture models) | CC0 patterns, original project work | 30 Dec 2026 |
 
 ## Animation
 
@@ -95,6 +96,7 @@ dressing and the pieces of Adyliget park (models/prop_town.glb, prop_cuki.glb; t
 In the game the props also take the photo materials above (wood, paint, metal, rock, rubber, concrete), laid on
 by models/surface.js. Of the model files, only the bark and leaf photographs below are third-party.
 The four understory plants in models/tree_ground.webp are our own seeded Blender models and renders (tools/blender/ground_plants.py); no outside source.
+The five detailed street props in models/prop_fine.glb are original procedural geometry (tools/blender/fine_street.py); no outside source or brand.
 
 | File | Source | Author | License | Checked |
 | --- | --- | --- | --- | --- |
