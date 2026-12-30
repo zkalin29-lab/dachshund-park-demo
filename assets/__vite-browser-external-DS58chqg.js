@@ -1,0 +1,1 @@
+const n=(t,e=2)=>t().catch(r=>{if(!e)throw r;return new Promise(o=>setTimeout(o,e>1?700:2500)).then(()=>n(t,e-1))}),a=Object.freeze(Object.defineProperty({__proto__:null},Symbol.toStringTag,{value:"Module"}));export{a as _,n as a};
