@@ -1,0 +1,135 @@
+{
+ "tris": [
+  10001,
+  1199
+ ],
+ "clips": {
+  "Idle": {
+   "seconds": 3.0,
+   "loop": true
+  },
+  "Walk": {
+   "seconds": 0.5333,
+   "loop": true,
+   "metres": 0.435,
+   "speed": 0.816
+  },
+  "Trot": {
+   "seconds": 0.4,
+   "loop": true,
+   "metres": 0.667,
+   "speed": 1.667
+  },
+  "Run": {
+   "seconds": 0.3333,
+   "loop": true,
+   "metres": 1.595,
+   "speed": 4.785
+  },
+  "SniffWalk": {
+   "seconds": 0.5333,
+   "loop": true,
+   "metres": 0.435,
+   "speed": 0.816
+  },
+  "Sniff": {
+   "seconds": 2.0,
+   "loop": true
+  },
+  "Sit": {
+   "seconds": 2.0,
+   "loop": true
+  },
+  "Lie": {
+   "seconds": 2.0,
+   "loop": true
+  },
+  "Shake": {
+   "seconds": 1.1,
+   "loop": false
+  },
+  "Bark": {
+   "seconds": 0.45,
+   "loop": false
+  },
+  "TailWag": {
+   "seconds": 0.4,
+   "loop": true
+  },
+  "Roll": {
+   "seconds": 0.8,
+   "loop": true
+  },
+  "Bow": {
+   "seconds": 1.8,
+   "loop": false
+  },
+  "HeadTiltL": {
+   "seconds": 1.3,
+   "loop": false
+  },
+  "HeadTiltR": {
+   "seconds": 1.3,
+   "loop": false
+  },
+  "Yawn": {
+   "seconds": 1.7,
+   "loop": false
+  }
+ },
+ "marks": {
+  "eye": [
+   0.0265,
+   0.4976,
+   0.2792,
+   0.0102
+  ],
+  "nose": [
+   0.0,
+   0.4784,
+   0.3728
+  ],
+  "mouth": [
+   0.0,
+   0.461,
+   0.304
+  ],
+  "lips": [
+   0.0,
+   0.4557,
+   0.4024
+  ],
+  "jaw": [
+   0.0,
+   0.4569,
+   0.2753
+  ],
+  "head": [
+   0.0,
+   0.48,
+   0.206
+  ],
+  "ear": [
+   0.0525,
+   0.5073,
+   0.2039
+  ],
+  "withers": [
+   0.046,
+   0.345,
+   0.105
+  ],
+  "hip": [
+   0.05,
+   0.285,
+   -0.123
+  ],
+  "neck": [
+   0.0,
+   0.408,
+   0.178
+  ],
+  "top": 0.384,
+  "wide": 0.093
+ }
+}
