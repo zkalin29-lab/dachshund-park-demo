@@ -12,6 +12,12 @@ with the source page, the author, the license and the date it was checked (see d
 Procedural textures in models/detail.js, dog.js and the rest of the code are made in code by
 this project and are not third-party assets. three.js (vendor/) is MIT, © three.js authors.
 
+## People
+
+| File | Source | Author | License | Checked |
+| --- | --- | --- | --- | --- |
+| tools/blender/bodies/man.glb (a pattern to build over, not in the game) | [MakeHuman base mesh and shape targets](https://github.com/makehumancommunity/mpfb2), put on our skeleton by tools/blender/real_bodies.py | MakeHuman community | CC0 (LICENSE.ASSETS.md) | 30 Dec 2026 |
+
 ## Animation
 
 | File | Source | Author | License | Checked |
