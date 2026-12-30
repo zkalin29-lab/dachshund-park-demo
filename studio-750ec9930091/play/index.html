@@ -1,0 +1,89 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Walk Studio</title><meta name="theme-color" content="#3a2418"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+body{--journal-ink:#3a2418;margin:0;overflow:hidden;background:#15141a;color:#fff9df;font:600 14px system-ui}
+canvas{display:block}
+/* Out of the page flow, so a phone never widens (zooms out) the page to fit the game canvas. */
+html,body{overflow:hidden;overscroll-behavior:none;width:100%;height:100%}body>canvas{position:fixed;top:0;left:0}
+button{font:inherit;color:inherit}
+#veil{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:#15141a;color:#fff9df;font-size:16px;opacity:0;pointer-events:none;transition:opacity .25s}
+#veil.on{opacity:1;pointer-events:auto}
+#ujpest-hud header,#ujpest-hud footer{position:fixed;left:16px;display:flex;align-items:center;gap:12px;padding:10px 15px;background:#3a2418e6;box-shadow:0 4px 16px #2c260f24;border:1px solid #fff4;border-radius:26px}
+#ujpest-hud header{top:16px;box-sizing:border-box;flex-wrap:wrap;row-gap:4px;max-width:calc(100vw - 326px)}#ujpest-hud header>*{white-space:nowrap}#ujpest-hud footer{bottom:16px;font-size:12px}
+#ujpest-hud button{background:none;border:none;cursor:pointer;padding:0}
+kbd{font:650 12px system-ui;letter-spacing:1px;color:#3a2418;background:#fff8e4;padding:3px 6px;border-radius:5px}
+#goal{color:#ffd9a0}#sniffs{color:#ffe7a6;white-space:nowrap}
+#demo[aria-pressed=true]{color:#ffd9a0}
+#park-link{color:#fff9df;text-underline-offset:3px;padding-left:12px;border-left:1px solid #fff4}
+#toast{position:fixed;top:72px;left:0;right:0;margin:auto;width:fit-content;max-width:min(560px,90vw);padding:10px 18px;border-radius:22px;background:#fff7df;color:#57382b;box-shadow:0 4px 16px #2c260f33;opacity:0;transition:opacity .3s,transform .3s;pointer-events:none;text-align:center}
+#toast.on{opacity:1}
+#credit{position:fixed;bottom:2px;right:8px;font:10px system-ui;color:#fff;text-shadow:0 1px 3px #000}#credit a{color:inherit}
+/* Under 1100 px there is no side panel, but the round season buttons stand on the right. */
+@media(max-width:1099px){#ujpest-hud header{max-width:calc(100vw - 80px)}}
+@media(max-width:640px){#ujpest-hud header,#ujpest-hud footer{font-size:11px;gap:6px;left:5px}
+/* The line is wider than a phone: it wraps, and leaves the right edge to the round buttons. */
+#ujpest-hud header{flex-wrap:wrap;row-gap:2px;top:8px;max-width:calc(100vw - 62px);box-sizing:border-box}#ujpest-hud header>*{white-space:nowrap}#park-link{padding-left:0;border-left:0}#credit{left:8px;text-align:right}}
+/* The loading screen and the colours of the shared interface (ui.js). */
+html{--ink:#26333f;--gold:#ffb52e}
+.ui #veil{display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;gap:14px;box-sizing:border-box;padding:0 24px max(34px,env(safe-area-inset-bottom));background:var(--ink);color:#fff;font:600 16px/1.3 Walk,"Arial Narrow",system-ui,sans-serif}
+.ui #veil b{font-size:clamp(64px,21vw,200px);font-weight:700;font-stretch:75%;line-height:.86;padding-bottom:.1em;letter-spacing:-.02em}
+.ui #veil i{height:4px;background:#ffffff38}.ui #veil i::before{content:"";display:block;height:100%;background:var(--gold);transform-origin:0 0;transform:scaleX(var(--got,0));transition:transform .4s}
+.ui #veil small{font-size:16px;font-variant-numeric:tabular-nums}
+.ui #veil p{margin:0;max-width:30em;font-size:20px;font-weight:500}.ui #veil button{align-self:flex-start;min-height:48px;padding:0 20px;border:0;border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:17px;cursor:pointer}
+.title #veil{overflow:hidden;gap:0;padding-bottom:max(30px,env(safe-area-inset-bottom))}
+.title #veil>*{position:relative;z-index:2}
+.title #veil>.scene{position:absolute;z-index:0;inset:0 0 auto;width:100%;height:68%;object-fit:cover;object-position:36% 60%;animation:title-in .6s both}
+.title #veil>.s1{animation:title-two 18s infinite both}.title #veil>.s2{animation:title-three 18s infinite both}
+.title #veil::after{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(transparent 48%,color-mix(in srgb,var(--ink) 62%,transparent) 58%,var(--ink) 67.5%)}
+.title #veil b{font-size:clamp(120px,41vw,260px);line-height:.8;padding-bottom:.08em;margin-left:-.03em}
+.title #veil p{margin:2px 0 26px;font-size:clamp(34px,10.5vw,60px);line-height:1;font-weight:600;font-stretch:75%}
+.title #veil i{margin-bottom:12px}
+@keyframes title-in{from{opacity:0}}
+@keyframes title-two{0%,31%{opacity:0}35%,96%{opacity:1}100%{opacity:0}}
+@keyframes title-three{0%,64%{opacity:0}68%,96%{opacity:1}100%{opacity:0}}
+@media(min-aspect-ratio:1/1){.title #veil{padding:0 calc(58% + 28px) max(26px,env(safe-area-inset-bottom)) max(28px,env(safe-area-inset-left))}
+.title #veil>.scene{inset:0 0 0 auto;width:58%;height:100%;object-position:50% 72%}.title #veil::after{background:linear-gradient(90deg,var(--ink) 42%,transparent 56%)}
+.title #veil b{font-size:clamp(84px,17vw,300px)}}
+@media(max-height:440px) and (min-aspect-ratio:1/1){.title #veil p{margin-bottom:16px;font-size:32px}}
+@media(prefers-reduced-motion:reduce){.title #veil>.s1,.title #veil>.s2{display:none}}
+</style>
+<script>document.documentElement.classList.add('ui');/* the browser's offer to install the game waits for its row in the menu (install.js) */addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.installOffer=e})</script>
+  <script type="module" crossorigin src="./assets/index-C4_ho62P.js"></script>
+</head>
+<body>
+<div id="ujpest-hud"><header><span id="place"></span><span id="goal" hidden></span><span id="sniffs" title="Biscuits found round the square" data-t-title="p.biscuits"></span><a id="park-link" href="https://zkalin29-lab.github.io/dachshund-park-demo/" target="_blank" rel="noopener" title="Open Tutu's walk in Újpest" data-t-title="p.tutu">Tutu / Újpest ↗</a></header>
+<div id="toast" role="status"></div>
+<footer><span><kbd>WASD</kbd> <span data-t="hud.walk.label">or click</span></span><span><kbd data-t="k.space">Space</kbd> <span data-t="hud.sprint.label">Sprint</span></span><span title="Or hold the middle mouse button and drag" data-t-title="hud.turn.tip"><kbd>Q</kbd><kbd>E</kbd> <span data-t="hud.turn.label">Turn</span></span><button id="follow" type="button"><kbd>F</kbd> <span data-t="p.lead">Let her lead</span></button><button id="map-button" type="button"><kbd>M</kbd> <span>Map</span></button><button id="journal-button" type="button"><kbd>J</kbd> <span data-t="hud.journal">Journal</span></button><button id="photo-button" type="button"><kbd>P</kbd> <span data-t="hud.photo">Photo</span></button><button id="night" type="button"><kbd>N</kbd> <span>Night</span></button></footer>
+<span id="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a></span></div>
+<div id="veil" class="on"><b></b><i></i><small></small></div>
+<script>(function(){var d=null;try{d=JSON.parse(localStorage.getItem('walk-studio.play'))}catch(e){}window.__draft=d;var b=document.querySelector('#veil b'),s=document.querySelector('#veil small');
+if(!d){b.textContent='Walk Studio';b.style.fontSize='64px';s.innerHTML='No walk to play yet. <a href="../" style="color:inherit">Open the editor</a> and press Play.';document.querySelector('#veil i').remove();return}
+var end=function(k){var t=d.texts['m.title'];return t?t[k]:d.name[k].split(' / ').pop()};window.__page={name:d.player.name.en,place:end('en'),hu:[d.player.name.hu,end('hu')],winter:[],green:[],fonts:['./assets/fonts/ui-latin.woff2','./assets/fonts/ui-latin-ext.woff2']};
+document.title=d.name.en;document.querySelector('#place').textContent=end('en');var l=Math.max(d.player.name.en.length,d.player.name.hu.length);
+if(l>5){var c=document.createElement('style');c.textContent='@media(orientation:portrait){.title #veil b{font-size:min(41vw,'+Math.floor(185/l)+'vw)!important}}';document.head.append(c)}})();(function(){
+ var P=window.__page,root=document.documentElement,q=new URLSearchParams(location.search),saved=null
+ if(!P||!root.classList.contains('ui')||q.get('title')==='off')return
+ try{saved=localStorage.getItem('dachshund.lang')}catch(e){}
+ var hu=(q.get('lang')||(q.has('test')?'en':saved)||navigator.language||'').toLowerCase().indexOf('hu')===0
+ var veil=document.querySelector('#veil'),line=document.createElement('p'),season=q.get('season'),month=new Date().getMonth(),from=0
+ root.classList.add('title');root.lang=hu?'hu':'en'
+ veil.querySelector('b').textContent=(hu&&window.__draft.languages.indexOf('hu')>=0?P.hu[0]:P.name);line.textContent=(hu&&window.__draft.languages.indexOf('hu')>=0?P.hu[1]:P.place);veil.querySelector('b').after(line);veil.querySelector('small').textContent=hu?'Betöltés':'Loading'
+ if(window.FontFace)P.fonts.forEach(function(url,i){
+  var f=new FontFace('Walk','url("'+url+'") format("woff2")',{weight:'400 800',stretch:'75% 100%',display:'swap',unicodeRange:i?'U+150-151, U+170-171':'U+0-2AF, U+2000-22FF'})
+  document.fonts.add(f);if(!i)f.load().catch(function(){})
+ })
+ try{season=season||(q.has('test')?'summer':localStorage.getItem('dachshund.season'))}catch(e){}
+ var tree=month===11||!month&&new Date().getDate()<7,all=(season?season==='winter':month===11||month<2)?P.winter.filter(function(f){return tree||!/-(tree|friends)\./.test(f)}):P.green
+ var first=q.has('test')?0:Math.floor(Math.random()*all.length)
+
+ ;(function next(i){
+  if(i>2||!all.length)return
+  var img=new Image();img.alt='';img.className='scene s'+i
+  img.onload=function(){
+   var now=performance.now(),name=veil.querySelector('b');if(!name||!root.classList.contains('title'))return
+   if(!i)from=now
+   img.style.animationDelay=Math.round(from-now)+'ms';veil.insertBefore(img,name);veil.classList.add('seen');next(i+1)
+  }
+  img.src=all[(first+i*Math.ceil(all.length/3))%all.length]
+ })(0)
+})()
+</script></body></html>
