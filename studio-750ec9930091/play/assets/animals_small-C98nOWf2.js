@@ -1,4 +1,4 @@
-import{n as Y,b as J,c as K}from"./make-way-CkP8BZWM.js";import{I as N,a2 as H,J as Z,V as q,C as D,Y as Q,a as W,a0 as X,F as A,h as $,E as tt,D as et,m as at,O as ot,c as O}from"./again-BZbPqEB-.js";const st={cat:1.4,hedgehog:1.5,rat:1.6,mouse:1.9},it=`
+import{n as Y,b as J,c as K}from"./make-way-D08o_sCr.js";import{I as N,a2 as H,J as Z,V as q,C as D,Y as Q,a as W,a0 as X,F as A,h as $,E as tt,D as et,m as at,O as ot,c as O}from"./again-BZbPqEB-.js";const st={cat:1.4,hedgehog:1.5,rat:1.6,mouse:1.9},it=`
 attribute float aPart;attribute float aMix;attribute vec4 iPose1;attribute vec4 iPose2;attribute vec4 iPose3;
 uniform vec3 uBodyP;uniform vec3 uHeadP;uniform vec3 uTailP;uniform vec3 uLegF;uniform vec3 uLegB;
 vec3 rx(vec3 v,float a){float c=cos(a),s=sin(a);return vec3(v.x,v.y*c-v.z*s,v.y*s+v.z*c);}
