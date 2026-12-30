@@ -12,6 +12,12 @@ with the source page, the author, the license and the date it was checked (see d
 Procedural textures in models/detail.js, dog.js and the rest of the code are made in code by
 this project and are not third-party assets. three.js (vendor/) is MIT, © three.js authors.
 
+## People
+
+| File | Source | Author | License | Checked |
+| --- | --- | --- | --- | --- |
+| tools/blender/bodies/man.glb (a pattern to build over, not in the game) | [MakeHuman base mesh and shape targets](https://github.com/makehumancommunity/mpfb2), put on our skeleton by tools/blender/real_bodies.py | MakeHuman community | CC0 (LICENSE.ASSETS.md) | 30 Dec 2026 |
+
 ## Animation
 
 | File | Source | Author | License | Checked |
@@ -88,6 +94,7 @@ dog-blimp.bin, textures/giant_hide.webp; tools/eggs), the dog toys, street
 dressing and the pieces of Adyliget park (models/prop_town.glb, prop_cuki.glb; tools/blender/pieces.py).
 In the game the props also take the photo materials above (wood, paint, metal, rock, rubber, concrete), laid on
 by models/surface.js. Of the model files, only the bark and leaf photographs below are third-party.
+The four understory plants in models/tree_ground.webp are our own seeded Blender models and renders (tools/blender/ground_plants.py); no outside source.
 
 | File | Source | Author | License | Checked |
 | --- | --- | --- | --- | --- |
@@ -96,6 +103,8 @@ by models/surface.js. Of the model files, only the bark and leaf photographs bel
 | models/tree_cherry.webp (bark strip) | https://polyhaven.com/a/sakura_bark | Poly Haven | CC0 | 2026-12-20 |
 | models/tree_spruce.webp (bark strip) | https://polyhaven.com/a/pine_bark | Poly Haven | CC0 | 2026-12-20 |
 | models/tree_lime.webp, tree_shrub.webp (leaves) | https://ambientcg.com/a/LeafSet024 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
+| models/tree_shrub_scan.webp (sprigs; bark strip as in tree_shrub.webp) | https://polyhaven.com/a/shrub_04 | Rico Cilliers (Poly Haven) | CC0 | 2026-12-30 |
+| tools/blender/bush-forms.json (where the bushes' leaves gather) | https://polyhaven.com/a/searsia_lucida | James Ray Cock, Jenelle van Heerden (Poly Haven) | CC0 | 2026-12-30 |
 | models/tree_maple.webp (leaves) | https://ambientcg.com/a/LeafSet010 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
 | models/tree_plane.webp (leaves; the bark is drawn) | https://ambientcg.com/a/LeafSet010 | Lennart Demes (ambientCG) | CC0 | 2026-12-23 |
 | models/tree_birch.webp (leaves) | https://ambientcg.com/a/LeafSet014 | Lennart Demes (ambientCG) | CC0 | 2026-12-22 |
