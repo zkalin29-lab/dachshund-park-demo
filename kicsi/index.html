@@ -29,6 +29,8 @@ html{--ink:#26333f;--gold:#ffb52e}
 .ui #veil i{height:4px;background:#ffffff38}.ui #veil i::before{content:"";display:block;height:100%;background:var(--gold);transform-origin:0 0;transform:scaleX(var(--got,0));transition:transform .4s}
 .ui #veil small{font-size:16px;font-variant-numeric:tabular-nums}
 .ui #veil p{margin:0;max-width:30em;font-size:20px;font-weight:500}.ui #veil button{align-self:flex-start;min-height:48px;padding:0 20px;border:0;border-radius:8px;background:#fff;color:var(--ink);font:inherit;font-size:17px;cursor:pointer}
+#roll-town{position:fixed;left:50%;bottom:8%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:8px;box-shadow:0 3px 14px #2b1f1529;font-size:17px;white-space:nowrap}
+#ujpest-hud #roll-town{background:#72263b;padding:0 20px}#roll-town[hidden],body.photo #roll-town{display:none}body.touch #roll-town kbd{display:none}
 .title #veil{overflow:hidden;gap:0;padding-bottom:max(30px,env(safe-area-inset-bottom))}
 .title #veil>*{position:relative;z-index:2}
 .title #veil>.scene{position:absolute;z-index:0;inset:0 0 auto;width:100%;height:68%;object-fit:cover;object-position:36% 60%;animation:title-in .6s both}
@@ -47,12 +49,13 @@ html{--ink:#26333f;--gold:#ffb52e}
 @media(prefers-reduced-motion:reduce){.title #veil>.s1,.title #veil>.s2{display:none}}
 </style>
 <script>document.documentElement.classList.add('ui');/* the browser's offer to install the game waits for its row in the menu (install.js) */addEventListener('beforeinstallprompt',function(e){e.preventDefault();window.installOffer=e})</script>
-  <script type="module" crossorigin src="./assets/index-Bga_coec.js"></script>
+  <script type="module" crossorigin src="./assets/index-De5RTV6e.js"></script>
 </head>
 <body>
 <div id="ujpest-hud"><header><span id="place">Klauzál tér</span><span id="goal" hidden></span><span id="sniffs" title="Biscuits found round the square" data-t-title="p.biscuits"></span><a id="park-link" href="https://zkalin29-lab.github.io/dachshund-park-demo/" target="_blank" rel="noopener" title="Open Tutu's walk in Újpest" data-t-title="p.tutu">Tutu / Újpest ↗</a></header>
 <div id="toast" role="status"></div>
 <footer><span><kbd>WASD</kbd> <span data-t="hud.walk.label">or click</span></span><span><kbd data-t="k.space">Space</kbd> <span data-t="hud.sprint.label">Sprint</span></span><span title="Or hold the middle mouse button and drag" data-t-title="hud.turn.tip"><kbd>Q</kbd><kbd>E</kbd> <span data-t="hud.turn.label">Turn</span></span><button id="follow" type="button"><kbd>F</kbd> <span data-t="p.lead">Let her lead</span></button><button id="map-button" type="button"><kbd>M</kbd> <span>Map</span></button><button id="journal-button" type="button"><kbd>J</kbd> <span data-t="hud.journal">Journal</span></button><button id="photo-button" type="button"><kbd>P</kbd> <span data-t="hud.photo">Photo</span></button><button id="night" type="button"><kbd>N</kbd> <span>Night</span></button></footer>
+<button id="roll-town" type="button" hidden data-t="hud.roll"><kbd>Tap Space</kbd> Roll down the hill</button>
 <span id="credit"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors · ODbL</a></span></div>
 <div id="veil" class="on"><b>Klauzál tér</b><i></i><small></small></div>
 <script>(function(){
