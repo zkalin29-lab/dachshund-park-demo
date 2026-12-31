@@ -121,3 +121,14 @@ species atlas; no other maps of the sets are used.
 `fonts/ui-latin.woff2`, `fonts/ui-latin-ext.woff2`: Archivo by Omnibus-Type, https://github.com/Omnibus-Type/Archivo, SIL Open Font License 1.1
 (not CC0; http://scripts.sil.org/OFL). Cut down to the English and Hungarian letters, widths 75 to 100 and weights 400 to 800.
 - `prop_fine_two.glb` — original procedural street lamps, bicycle rack, bin, letterbox, drinking fountain, boat and jetty (Blender; gpt, 31 Dec 2026), no external assets.
+
+## The café by the water tower
+
+Built by tools/blender/cafe/build.sh. Sizes and light layers follow the design handbook of [atelier-mcp](https://github.com/MickeyBadBad/atelier-mcp) (MIT); nothing of its code or files is used.
+
+| File | Source | Author | License | Checked |
+| --- | --- | --- | --- | --- |
+| textures/cafe/floor.webp | [herringbone_parquet](https://polyhaven.com/a/herringbone_parquet) | Jenelle van Heerden, Sergej Majboroda (Poly Haven) | CC0 | 2026-12-31 |
+| textures/cafe/wood.webp | [walnut_veneer_02](https://polyhaven.com/a/walnut_veneer_02), stained darker | Jenelle van Heerden (Poly Haven) | CC0 | 2026-12-31 |
+| textures/cafe/plaster.webp | [painted_plaster_wall](https://polyhaven.com/a/painted_plaster_wall), greyscale | Amal Kumar (Poly Haven) | CC0 | 2026-12-31 |
+| models/cafe_things_day.glb, cafe_things_night.glb and textures/cafe/atlas.webp | [strawberry_chocolate_cake](https://polyhaven.com/a/strawberry_chocolate_cake), [carrot_cake](https://polyhaven.com/a/carrot_cake), [croissant](https://polyhaven.com/a/croissant), [tea_set_01](https://polyhaven.com/a/tea_set_01), [potted_plant_02](https://polyhaven.com/a/potted_plant_02), [potted_plant_04](https://polyhaven.com/a/potted_plant_04), [brass_vase_03](https://polyhaven.com/a/brass_vase_03), [mantel_clock_01](https://polyhaven.com/a/mantel_clock_01), [wicker_basket_01](https://polyhaven.com/a/wicker_basket_01), [hanging_picture_frame_03](https://polyhaven.com/a/hanging_picture_frame_03), reduced; all else in them is project-built (tools/blender/cafe) | Kuutti Siitonen; Greg Zaal, James Ray Cock; Greg Zaal, Dario Barresi; James Ray Cock, Rico Cilliers, Jurita Burger; Rico Cilliers; James Ray Cock; Yann Kervran, Rico Cilliers (Poly Haven) | CC0 | 2026-12-31 |
