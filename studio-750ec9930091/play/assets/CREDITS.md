@@ -120,3 +120,4 @@ species atlas; no other maps of the sets are used.
 
 `fonts/ui-latin.woff2`, `fonts/ui-latin-ext.woff2`: Archivo by Omnibus-Type, https://github.com/Omnibus-Type/Archivo, SIL Open Font License 1.1
 (not CC0; http://scripts.sil.org/OFL). Cut down to the English and Hungarian letters, widths 75 to 100 and weights 400 to 800.
+- `prop_fine_two.glb` — original procedural street lamps, bicycle rack, bin, letterbox, drinking fountain, boat and jetty (Blender; gpt, 31 Dec 2026), no external assets.
